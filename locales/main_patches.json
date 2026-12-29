@@ -672,6 +672,22 @@
         "replace": "meta:{title:\"Назад\",icon:\"sidebar-chat\""
       },
       {
+        "find": "r0t={left:\"左键\",middle:\"中键\",right:\"右键\",backward:\"后退\",forward:\"前进\"}",
+        "replace": "r0t={left:\"ЛКМ\",middle:\"СКМ\",right:\"ПКМ\",backward:\"Назад\",forward:\"Вперёд\"}"
+      },
+      {
+        "find": "\"aria-label\":\"鼠标按键记录\"",
+        "replace": "\"aria-label\":\"Журнал нажатий мыши\""
+      },
+      {
+        "find": "\"aria-label\":\"实时测试信息\"",
+        "replace": "\"aria-label\":\"Текущие показатели\""
+      },
+      {
+        "find": "t[10]=de(\"span\",{class:\"mouse-label\"},\"ms\",-1)",
+        "replace": "t[10]=de(\"span\",{class:\"mouse-label\"},\"мс\",-1)"
+      },
+      {
         "find": "[{key:\"keyboard\",label:\"键盘测试\"},{key:\"mouse\",label:\"鼠标测试\"},{key:\"hid\",label:\"HID 设备\"}]",
         "replace": "[{key:\"keyboard\",label:\"Клавиатура\"},{key:\"mouse\",label:\"Мышь\"},{key:\"hid\",label:\"HID-устройства\"}]"
       },

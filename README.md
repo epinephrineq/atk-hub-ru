@@ -2,7 +2,7 @@
 
 Исправленный и вычитанный русский перевод для настольного клиента **ATK HUB** (Windows), включая интерфейс, настройки мыши/сенсора/макросов, подсказку в системном трее, виджет батареи на панели задач и запасные уведомления.
 
-> **Текущая поддерживаемая версия:** `ASAR v88 / App v33` (`CUR_ASAR_VERSION: 88`, `APP_VERSION: 33`), релиз `v88-app33.2`.
+> **Текущая поддерживаемая версия:** `ASAR v88 / App v33` (`CUR_ASAR_VERSION: 88`, `APP_VERSION: 33`), релиз `v88-app33.3`.
 
 ## Возможности
 
@@ -11,7 +11,7 @@
   - `static/RU-D8PRuv0w.js` (`763` строки) — синхронизированы `685` ключей, убраны китайские вкрапления, сохранены правильные плейсхолдеры `{0}`, выровнены «ё», `…`, `2.4 ГГц`.
   - `static/RU-BZm_xdGx.js` (`226` строк) — системные макросы Lua.
 - **Перевод захардкоженных UI-строк вне словарей (`locales/main_patches.json`)**:
-  - `22` файла в `resources\main\app.asar` (`825` замен):
+  - `22` файла в `resources\main\app.asar` (`829` замен):
     - **«Тест клавиш»** (`KeyboardTest`: клавиатура, мышь, HID-устройства — **0** оставшихся иероглифов);
     - **Компоненты `useDevice-CBIM0Bf7.js`**: `MyDeviceV3`, `OnboardingGuide`, `EffectAdvancedParams`, `VelotaCustomLightPresetPanel`, `ScreenImageUpload`, `PixelGrid`, `InternetCafeModeDialog`, `ScoreComposer`, `DemoKeymapEditor`, `MacroDetailDialog`, `TGLChangeKey`, `DesktopOnlyGuide`, предпросмотр профилей, фолбэк-названия подсветок и маршруты;
     - **Плавающая панель / общие модули**: `FloatingToolbar*`, `FloatingSelectionOverlayPage`, `bootstrap`, `CalibrationDialog`, `useCustomLightPresets`, `AtkColorPicker`, `plugin-market`, `load-pc-script-page`, `bykb-keyboard-controller`, `keyboard-info.util`, `via`, `keyboard.code-map`, `profile-utils`, `gif-import`, `image-to-frame`, `base-hid-device`, `auth-session`, `index-4K1MOpoR`, `filter-CgcTL5ku`, `SvgIcon` (API-ошибки).
