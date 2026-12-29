@@ -21,6 +21,198 @@
       {
         "find": "(item.sleep?' · 休眠':'')",
         "replace": "(item.sleep?' · Сон':'')"
+      },
+      {
+        "find": "title:`自定义壁纸 ${n.slice(0,8)}`",
+        "replace": "title:`Свои обои ${n.slice(0,8)}`"
+      },
+      {
+        "find": "title:\"请选择你的游戏\",filters:[{name:\"游戏文件\"",
+        "replace": "title:\"Выберите игру\",filters:[{name:\"Файлы игр\""
+      },
+      {
+        "find": "{name:\"所有文件\",extensions:[\"*\"]}],properties:[\"openFile\"]",
+        "replace": "{name:\"Все файлы\",extensions:[\"*\"]}],properties:[\"openFile\"]"
+      },
+      {
+        "find": "title:e===\"exe\"?\"选择应用程序\":\"选择文件\",properties:[\"openFile\"],filters:e===\"exe\"?[{name:\"应用程序\",extensions:[\"exe\"]}]:[{name:\"所有文件\",extensions:[\"*\"]}]",
+        "replace": "title:e===\"exe\"?\"Выберите приложение\":\"Выберите файл\",properties:[\"openFile\"],filters:e===\"exe\"?[{name:\"Приложения\",extensions:[\"exe\"]}]:[{name:\"Все файлы\",extensions:[\"*\"]}]"
+      },
+      {
+        "find": "title:\"导入 Lua 脚本\",properties:[\"openFile\"]",
+        "replace": "title:\"Импорт скрипта Lua\",properties:[\"openFile\"]"
+      },
+      {
+        "find": "return{ok:!1,error:\"仅支持扩展名为 .lua 的文件\"}",
+        "replace": "return{ok:!1,error:\"Поддерживаются только файлы с расширением .lua\"}"
+      },
+      {
+        "find": "title:\"导出 Lua 脚本\",defaultPath:",
+        "replace": "title:\"Экспорт скрипта Lua\",defaultPath:"
+      },
+      {
+        "find": "title:\"选择一个地方保存文件\",defaultPath:I.app.getPath(\"downloads\"),filters:[{extensions:[\".v-current-log\"],name:\"日志文件\"}]",
+        "replace": "title:\"Выберите место сохранения файла\",defaultPath:I.app.getPath(\"downloads\"),filters:[{extensions:[\".v-current-log\"],name:\"Файлы журнала\"}]"
+      },
+      {
+        "find": "[{id:\"idle\",label:\"待机\",en:\"Idle\"",
+        "replace": "[{id:\"idle\",label:\"Ожидание\",en:\"Idle\""
+      },
+      {
+        "find": "{id:\"running-right\",label:\"向右跑\",en:\"Run right\"",
+        "replace": "{id:\"running-right\",label:\"Бег вправо\",en:\"Run right\""
+      },
+      {
+        "find": "{id:\"running-left\",label:\"向左跑\",en:\"Run left\"",
+        "replace": "{id:\"running-left\",label:\"Бег влево\",en:\"Run left\""
+      },
+      {
+        "find": "{id:\"waving\",label:\"挥手\",en:\"Wave\"",
+        "replace": "{id:\"waving\",label:\"Приветствие\",en:\"Wave\""
+      },
+      {
+        "find": "{id:\"jumping\",label:\"跳跃\",en:\"Jump\"",
+        "replace": "{id:\"jumping\",label:\"Прыжок\",en:\"Jump\""
+      },
+      {
+        "find": "{id:\"failed\",label:\"沮丧\",en:\"Sad\"",
+        "replace": "{id:\"failed\",label:\"Грусть\",en:\"Sad\""
+      },
+      {
+        "find": "{id:\"waiting\",label:\"等待\",en:\"Wait\"",
+        "replace": "{id:\"waiting\",label:\"Пауза\",en:\"Wait\""
+      },
+      {
+        "find": "{id:\"running\",label:\"原地跑\",en:\"Run\"",
+        "replace": "{id:\"running\",label:\"Бег на месте\",en:\"Run\""
+      },
+      {
+        "find": "{id:\"review\",label:\"思考\",en:\"Think\"",
+        "replace": "{id:\"review\",label:\"Раздумье\",en:\"Think\""
+      },
+      {
+        "find": "title:\"划词 · 独立浮窗\"",
+        "replace": "title:\"Выделение · Плавающее окно\""
+      },
+      {
+        "find": "<span>划词 · 独立浮窗</span><span class=\"badge\" id=\"cnt\">0 字</span>",
+        "replace": "<span>Выделение · Плавающее окно</span><span class=\"badge\" id=\"cnt\">0 симв.</span>"
+      },
+      {
+        "find": "id=\"copy\">复制全文</button>",
+        "replace": "id=\"copy\">Копировать всё</button>"
+      },
+      {
+        "find": "id=\"hub\">打开划词设置</button>",
+        "replace": "id=\"hub\">Настройки выделения</button>"
+      },
+      {
+        "find": "id=\"close\">关闭</button>",
+        "replace": "id=\"close\">Закрыть</button>"
+      },
+      {
+        "find": "<p class=\"hint\">由主进程直接绘制，不依赖 HUB 页面是否加载；锚点贴近划选松手或鼠标位置。</p>",
+        "replace": "<p class=\"hint\">Отрисовано главным процессом и не зависит от загрузки окна HUB.</p>"
+      },
+      {
+        "find": "baseMenuList\",[{label:\"显示主界面\",type:\"button\",action:\"show-main\"},{label:\"退出应用\",type:\"button\",action:\"exit-app\"}]",
+        "replace": "baseMenuList\",[{label:\"Открыть ATK HUB\",type:\"button\",action:\"show-main\"},{label:\"Выход\",type:\"button\",action:\"exit-app\"}]"
+      },
+      {
+        "find": "menuList\",[{label:\"显示主界面\",type:\"button\",action:\"show-main\"},{label:\"退出应用\",type:\"button\",action:\"exit-app\"}]",
+        "replace": "menuList\",[{label:\"Открыть ATK HUB\",type:\"button\",action:\"show-main\"},{label:\"Выход\",type:\"button\",action:\"exit-app\"}]"
+      },
+      {
+        "find": "title:\"无法自动重启\",message:\"未能向系统提交重启指令，可能被权限、组策略或其它安全设置拦截。\"",
+        "replace": "title:\"Не удалось перезагрузить автоматически\",message:\"Не удалось отправить команду перезагрузки системе — возможно, её заблокировали права доступа, групповые политики или антивирус.\""
+      },
+      {
+        "find": "e===\"win32\"?\"请保存未完成的文档与工作内容后，使用开始菜单或电源菜单手动重启电脑；笔记本电脑也可通过任务栏中的电源选项操作。\"",
+        "replace": "e===\"win32\"?\"Сохраните открытые документы и перезагрузите компьютер вручную через меню «Пуск» → «Выключение».\""
+      },
+      {
+        "find": "buttons:[\"知道了\"],defaultId:0,noLink:!0",
+        "replace": "buttons:[\"Понятно\"],defaultId:0,noLink:!0"
+      },
+      {
+        "find": "title:\"许可证验证失败\",message:\"许可证验证失败: 请激活您的应用程序。\",detail:\"此功能需要有效的许可证才能使用。\",buttons:[\"激活\",\"退出\"]",
+        "replace": "title:\"Ошибка проверки лицензии\",message:\"Лицензия не подтверждена: активируйте приложение.\",detail:\"Для этой функции требуется действующая лицензия.\",buttons:[\"Активировать\",\"Выход\"]"
+      },
+      {
+        "find": "title:\"服务异常\",detail:\"检测到服务进程消失，请重新启动应用程序\",message:\"服务异常，请重新启动应用程序\",buttons:[\"重启应用\"]",
+        "replace": "title:\"Сбой службы\",detail:\"Фоновый процесс завершился — перезапустите приложение.\",message:\"Сбой службы. Перезапустите приложение.\",buttons:[\"Перезапустить\"]"
+      },
+      {
+        "find": "title:\"更新失败\",message:\"更新遇到了问题, 请从官网重新下载并覆盖安装\",type:\"warning\",buttons:[\"从官网重新下载\",\"取消\"]",
+        "replace": "title:\"Ошибка обновления\",message:\"Не удалось обновить приложение. Скачайте установщик с официального сайта и установите поверх.\",type:\"warning\",buttons:[\"Скачать с сайта\",\"Отмена\"]"
+      },
+      {
+        "find": "title:\"更新提示\",message:\"程序更新完成\",buttons:[\"确定\"]",
+        "replace": "title:\"Обновление\",message:\"Обновление успешно завершено\",buttons:[\"ОК\"]"
+      },
+      {
+        "find": "title:\"环境提醒\",message:`当前环境为: ${js}`,buttons:[\"确认\"]",
+        "replace": "title:\"Среда выполнения\",message:`Текущая среда: ${js}`,buttons:[\"ОК\"]"
+      },
+      {
+        "find": "{status:\"checking\",message:\"正在检查服务文件...\"}",
+        "replace": "{status:\"checking\",message:\"Проверка файлов службы…\"}"
+      },
+      {
+        "find": "{status:\"checking\",message:\"正在检查服务状态...\"}",
+        "replace": "{status:\"checking\",message:\"Проверка состояния службы…\"}"
+      },
+      {
+        "find": "message:`正在下载服务... ${Math.floor(m*100)}%`",
+        "replace": "message:`Загрузка службы… ${Math.floor(m*100)}%`"
+      },
+      {
+        "find": "message:`正在下载服务... ${Math.floor(s*100)}%`",
+        "replace": "message:`Загрузка службы… ${Math.floor(s*100)}%`"
+      },
+      {
+        "find": "message:m===0?\"正在启动服务...\":\"服务已就绪\"",
+        "replace": "message:m===0?\"Запуск службы…\":\"Служба готова\""
+      },
+      {
+        "find": "message:s===0?\"正在启动服务...\":\"服务已就绪\"",
+        "replace": "message:s===0?\"Запуск службы…\":\"Служба готова\""
+      },
+      {
+        "find": "message:\"服务启动失败: \"+f.Message",
+        "replace": "message:\"Ошибка запуска службы: \"+f.Message"
+      },
+      {
+        "find": "Message:\"服务启动失败: \"+f.Message",
+        "replace": "Message:\"Ошибка запуска службы: \"+f.Message"
+      },
+      {
+        "find": "{status:\"ready\",message:\"服务已启动\"}",
+        "replace": "{status:\"ready\",message:\"Служба запущена\"}"
+      },
+      {
+        "find": "{status:\"connecting\",message:\"正在连接到设备...\"}",
+        "replace": "{status:\"connecting\",message:\"Подключение к устройству…\"}"
+      },
+      {
+        "find": "{status:\"connected\",message:\"设备已连接\"}",
+        "replace": "{status:\"connected\",message:\"Устройство подключено\"}"
+      },
+      {
+        "find": "message:\"WebSocket连接失败: \"+l.Message",
+        "replace": "message:\"Ошибка подключения WebSocket: \"+l.Message"
+      },
+      {
+        "find": "message:\"启动过程出错: \"+String(a)",
+        "replace": "message:\"Ошибка запуска: \"+String(a)"
+      },
+      {
+        "find": "Message:\"BYKB 音乐服务已启动并连接\"",
+        "replace": "Message:\"Служба музыки BYKB запущена и подключена\""
+      },
+      {
+        "find": "n(\"verify\",\"设备已连接，正在完成最终复查\")",
+        "replace": "n(\"verify\",\"Устройство подключено, завершение проверки\")"
       }
     ]
   },

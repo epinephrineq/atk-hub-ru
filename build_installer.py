@@ -13,6 +13,7 @@ Configuration (./locales/meta.json):
 Supported inputs in ./locales/:
   - <module>.json (compiled to ESM using ./locales/exports.json)
   - OR prebuilt <module>.js
+  - Optional main_patches.json (surgical UTF-8 string replacements for resources/main/app.asar)
   - Optional shell_patches.json (surgical UTF-8 string replacements for resources/app.asar)
 """
 import hashlib
@@ -57,14 +58,14 @@ def load_meta():
     return {"curAsarVersion": 0, "appVersion": 0, "modules": mods}
 
 
-def load_shell_patches():
-    sp_path = os.path.join(LOCALES_DIR, "shell_patches.json")
-    if not os.path.exists(sp_path):
+def load_patch_list(filename):
+    path = os.path.join(LOCALES_DIR, filename)
+    if not os.path.exists(path):
         return []
-    with open(sp_path, encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         data = json.load(f)
     if not isinstance(data, list):
-        raise ValueError("shell_patches.json must be a JSON array")
+        raise ValueError(f"{filename} must be a JSON array")
     return data
 
 
@@ -148,7 +149,8 @@ def compile_exe(payload_zip, out_exe, include_manifest=True):
 def build_payload_zip(payload_zip):
     meta = load_meta()
     modules = prepare_js_modules(meta["modules"])
-    shell_patches = load_shell_patches()
+    main_patches = load_patch_list("main_patches.json")
+    shell_patches = load_patch_list("shell_patches.json")
 
     node = shutil.which("node")
     if node:
@@ -171,11 +173,15 @@ def build_payload_zip(payload_zip):
         "appVersion": meta["appVersion"],
         "modules": list(modules.keys()),
         "patchedHashes": {rel: hashlib.sha256(blob).hexdigest() for rel, blob in modules.items()},
+        "hasMainPatches": len(main_patches) > 0,
         "hasShellPatches": len(shell_patches) > 0,
     }
 
     with zipfile.ZipFile(payload_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         zf.writestr("patch_meta.json", json.dumps(patch_meta, ensure_ascii=False, indent=2).encode("utf-8"))
+        if main_patches:
+            zf.writestr("main_patches.json", json.dumps(main_patches, ensure_ascii=False, indent=2).encode("utf-8"))
+            print(f"[OK] Bundled main_patches.json ({len(main_patches)} files)")
         if shell_patches:
             zf.writestr("shell_patches.json", json.dumps(shell_patches, ensure_ascii=False, indent=2).encode("utf-8"))
             print(f"[OK] Bundled shell_patches.json ({len(shell_patches)} files)")

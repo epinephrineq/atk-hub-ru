@@ -19,6 +19,7 @@ namespace AtkHubRuInstaller
         public int appVersion;
         public List<string> modules = new List<string>();
         public Dictionary<string, string> patchedHashes = new Dictionary<string, string>(StringComparer.Ordinal);
+        public bool hasMainPatches;
         public bool hasShellPatches;
     }
 
@@ -38,6 +39,7 @@ namespace AtkHubRuInstaller
     {
         public PatchMeta Meta = new PatchMeta();
         public Dictionary<string, byte[]> MainReplacements = new Dictionary<string, byte[]>(StringComparer.Ordinal);
+        public List<ShellPatchFile> MainPatches = new List<ShellPatchFile>();
         public List<ShellPatchFile> ShellPatches = new List<ShellPatchFile>();
     }
 
@@ -51,7 +53,8 @@ namespace AtkHubRuInstaller
                 try
                 {
                     var payload = LoadEmbeddedPayload();
-                    AsarPatcher.PatchFile(args[1], args[2], payload.MainReplacements, null, msg => { });
+                    var mainTextMap = BuildShellPatchMap(payload.MainPatches);
+                    AsarPatcher.PatchFile(args[1], args[2], payload.MainReplacements, mainTextMap, msg => { });
                     return 0;
                 }
                 catch (Exception ex)
@@ -118,6 +121,11 @@ namespace AtkHubRuInstaller
                             {
                                 var m = serializer.Deserialize<PatchMeta>(Encoding.UTF8.GetString(ms.ToArray()));
                                 if (m != null) payload.Meta = m;
+                            }
+                            else if (norm == "main_patches.json")
+                            {
+                                var mp = serializer.Deserialize<List<ShellPatchFile>>(Encoding.UTF8.GetString(ms.ToArray()));
+                                if (mp != null) payload.MainPatches = mp;
                             }
                             else if (norm == "shell_patches.json")
                             {
@@ -739,7 +747,13 @@ namespace AtkHubRuInstaller
                         var payload = Program.LoadEmbeddedPayload();
                         var meta = payload.Meta;
                         List<string> missing;
-                        if (!AsarPatcher.HasAllEntries(mainAsar, payload.MainReplacements.Keys, out missing))
+                        var mainMap = Program.BuildShellPatchMap(payload.MainPatches);
+                        var allMainTargets = new List<string>(payload.MainReplacements.Keys);
+                        foreach (var k in mainMap.Keys)
+                        {
+                            if (!payload.MainReplacements.ContainsKey(k)) allMainTargets.Add(k);
+                        }
+                        if (!AsarPatcher.HasAllEntries(mainAsar, allMainTargets, out missing))
                         {
                             throw new InvalidOperationException(
                                 "Установленная версия ATK HUB не совпадает с версией русификатора.\n" +
@@ -766,18 +780,21 @@ namespace AtkHubRuInstaller
 
                         // 1. Patch resources\main\app.asar
                         var currentHashes = AsarPatcher.ReadEntryHashes(mainAsar, payload.MainReplacements.Keys);
-                        bool mainAlreadyPatched = AsarPatcher.MatchesHashes(currentHashes, meta.patchedHashes);
+                        bool mainTextPatched = mainMap.Count == 0 || AsarPatcher.AreTextPatchesAlreadyApplied(mainAsar, mainMap);
+                        bool mainAlreadyPatched = AsarPatcher.MatchesHashes(currentHashes, meta.patchedHashes) && mainTextPatched;
+                        bool mainBakSameEnv = false;
                         bool mainBakValid = false;
                         if (File.Exists(mainBak))
                         {
                             List<string> bakMissing;
-                            bool bakHasEntries = AsarPatcher.HasAllEntries(mainBak, payload.MainReplacements.Keys, out bakMissing);
+                            bool bakHasEntries = AsarPatcher.HasAllEntries(mainBak, allMainTargets, out bakMissing);
                             string savedTag = ReadBakMeta(mainBakMeta);
+                            mainBakSameEnv = bakHasEntries && hasEnv && savedTag == envTag;
                             mainBakValid = bakHasEntries && (savedTag == null || !hasEnv || savedTag == envTag);
                         }
 
                         string mainSource;
-                        if (mainAlreadyPatched && mainBakValid)
+                        if (mainBakSameEnv || (mainAlreadyPatched && mainBakValid))
                         {
                             AppendLog("Используем резервную копию основного интерфейса: " + mainBak);
                             mainSource = mainBak;
@@ -797,23 +814,25 @@ namespace AtkHubRuInstaller
                         }
 
                         AppendLog("Обновляем resources\\main\\app.asar...");
-                        AsarPatcher.PatchFile(mainSource, mainAsar, payload.MainReplacements, null, AppendLog);
+                        AsarPatcher.PatchFile(mainSource, mainAsar, payload.MainReplacements, mainMap, AppendLog);
 
-                        // 2. Patch resources\app.asar (tray tooltip, taskbar battery & fallback notifications)
+                        // 2. Patch resources\app.asar (tray tooltip, taskbar battery, dialogs & fallback notifications)
                         if (doShell)
                         {
                             bool shellAlreadyPatched = AsarPatcher.AreTextPatchesAlreadyApplied(shellAsar, shellMap);
+                            bool shellBakSameEnv = false;
                             bool shellBakValid = false;
                             if (File.Exists(shellBak))
                             {
                                 List<string> sMissing;
                                 bool sHasEntries = AsarPatcher.HasAllEntries(shellBak, shellMap.Keys, out sMissing);
                                 string savedTag = ReadBakMeta(shellBakMeta);
+                                shellBakSameEnv = sHasEntries && hasEnv && savedTag == envTag;
                                 shellBakValid = sHasEntries && (savedTag == null || !hasEnv || savedTag == envTag);
                             }
 
                             string shellSource;
-                            if (shellAlreadyPatched && shellBakValid)
+                            if (shellBakSameEnv || (shellAlreadyPatched && shellBakValid))
                             {
                                 AppendLog("Используем резервную копию оболочки (трей): " + shellBak);
                                 shellSource = shellBak;
@@ -832,7 +851,7 @@ namespace AtkHubRuInstaller
                                 shellSource = shellAsar;
                             }
 
-                            AppendLog("Обновляем resources\\app.asar (трей и уведомления)...");
+                            AppendLog("Обновляем resources\\app.asar (трей, диалоги и уведомления)...");
                             AsarPatcher.PatchFile(shellSource, shellAsar, new Dictionary<string, byte[]>(StringComparer.Ordinal), shellMap, AppendLog);
                         }
 
