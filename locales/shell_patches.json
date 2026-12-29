@@ -1,0 +1,77 @@
+[
+  {
+    "file": "dist-electron/main/index.js",
+    "replacements": [
+      {
+        "find": "o.sleep?\"休眠\":\"在线\"",
+        "replace": "o.sleep?\"Спящий режим\":\"В сети\""
+      },
+      {
+        "find": "o.isCharging&&c.push(\"充电中\")",
+        "replace": "o.isCharging&&c.push(\"Зарядка\")"
+      },
+      {
+        "find": "charging.alt='充电中'",
+        "replace": "charging.alt='Зарядка'"
+      },
+      {
+        "find": "(item.isCharging?' · 充电中':'')",
+        "replace": "(item.isCharging?' · Зарядка':'')"
+      },
+      {
+        "find": "(item.sleep?' · 休眠':'')",
+        "replace": "(item.sleep?' · Сон':'')"
+      }
+    ]
+  },
+  {
+    "file": "dist/notification/assets/Home-Cw9oKySU.js",
+    "replacements": [
+      {
+        "find": "name:\"电量提醒\"",
+        "replace": "name:\"Заряд батареи\""
+      },
+      {
+        "find": "name:\"系统通知\"",
+        "replace": "name:\"Системное уведомление\""
+      },
+      {
+        "find": "r?.payload?.message||\"通知\"",
+        "replace": "r?.payload?.message||\"Уведомление\""
+      },
+      {
+        "find": "r?.payload?.title||\"通知\"",
+        "replace": "r?.payload?.title||\"Уведомление\""
+      },
+      {
+        "find": "t.item?.payload?.message||\"设备电量低，请及时充电\"",
+        "replace": "t.item?.payload?.message||\"Низкий заряд устройства — подключите зарядку\""
+      },
+      {
+        "find": "t.item?.payload?.deviceName||\"ATK 裂空F1\"",
+        "replace": "t.item?.payload?.deviceName||\"ATK F1\""
+      },
+      {
+        "find": "s.item?.payload?.title||\"系统通知\"",
+        "replace": "s.item?.payload?.title||\"Системное уведомление\""
+      },
+      {
+        "find": "s.item?.payload?.message||\"系统\"",
+        "replace": "s.item?.payload?.message||\"Система\""
+      }
+    ]
+  },
+  {
+    "file": "dist/notification/assets/index-DmUEvfDV.js",
+    "replacements": [
+      {
+        "find": "a?.payload?.message||\"设备电量低，请及时充电\"",
+        "replace": "a?.payload?.message||\"Низкий заряд устройства — подключите зарядку\""
+      },
+      {
+        "find": "a?.payload?.deviceName||\"ATK 裂空F1\"",
+        "replace": "a?.payload?.deviceName||\"ATK F1\""
+      }
+    ]
+  }
+]

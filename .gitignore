@@ -1,0 +1,16 @@
+# Prebuilt archives and binaries (proprietary ATK HUB assets / compiled artifacts)
+*.asar
+*.asar.bak
+*.asar.bak.meta
+*.asar.tmp
+*.exe
+*.zip
+
+# Python cache and temp files
+__pycache__/
+*.py[cod]
+installer_src/_check_tmp/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
