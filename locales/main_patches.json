@@ -651,5 +651,2762 @@
         "replace": "\" Готово \""
       }
     ]
+  },
+  {
+    "file": "static/useDevice-CBIM0Bf7.js",
+    "replacements": [
+      {
+        "find": "meta:{title:\"探索\"}",
+        "replace": "meta:{title:\"Обзор\"}"
+      },
+      {
+        "find": "meta:{title:\"键盘测试\"}",
+        "replace": "meta:{title:\"Тест клавиш\"}"
+      },
+      {
+        "find": "meta:{title:\"托盘View\",hiddenLayout:!0}",
+        "replace": "meta:{title:\"Трей\",hiddenLayout:!0}"
+      },
+      {
+        "find": "meta:{title:\"返回\",icon:\"sidebar-chat\"",
+        "replace": "meta:{title:\"Назад\",icon:\"sidebar-chat\""
+      },
+      {
+        "find": "[{key:\"keyboard\",label:\"键盘测试\"},{key:\"mouse\",label:\"鼠标测试\"},{key:\"hid\",label:\"HID 设备\"}]",
+        "replace": "[{key:\"keyboard\",label:\"Клавиатура\"},{key:\"mouse\",label:\"Мышь\"},{key:\"hid\",label:\"HID-устройства\"}]"
+      },
+      {
+        "find": "productName:a.productName||\"未知设备\"",
+        "replace": "productName:a.productName||\"Неизвестное устройство\""
+      },
+      {
+        "find": "le.value=\"读取设备失败，请检查连接后重试。\"",
+        "replace": "le.value=\"Не удалось прочитать устройства. Проверьте подключение и повторите попытку.\""
+      },
+      {
+        "find": "le.value=\"无法读取设备，请检查连接后重试。\"",
+        "replace": "le.value=\"Не удаётся получить доступ к устройству. Проверьте подключение и повторите попытку.\""
+      },
+      {
+        "find": "t[2]=de(\"span\",null,\"按键历史\",-1)",
+        "replace": "t[2]=de(\"span\",null,\"История нажатий\",-1)"
+      },
+      {
+        "find": "class:\"keyboard-history-note\"},\"最新在前 · 最近 \"+N(q1t)+\" 条\"",
+        "replace": "class:\"keyboard-history-note\"},\"Сначала новые · последние \"+N(q1t)"
+      },
+      {
+        "find": "de(\"th\",null,\"按键\"),de(\"th\",null,\"状态\"),de(\"th\",null,\"按下时间\"),de(\"th\",null,\"抬起时间\"),de(\"th\",null,\"按住时长\"),de(\"th\",{title:\"本次按下与上一次任意按键按下之间的时间\"},\"按下间隔\")",
+        "replace": "de(\"th\",null,\"Клавиша\"),de(\"th\",null,\"Статус\"),de(\"th\",null,\"Нажата\"),de(\"th\",null,\"Отпущена\"),de(\"th\",null,\"Удержание\"),de(\"th\",{title:\"Интервал между текущим нажатием и предыдущим нажатием любой клавиши\"},\"Интервал\")"
+      },
+      {
+        "find": "N(e.upTime?\"已抬起\":e.interrupted?\"未捕获抬起\":\"按住中\")",
+        "replace": "N(e.upTime?\"Отпущена\":e.interrupted?\"Отпускание не поймано\":\"Удерживается\")"
+      },
+      {
+        "find": "N(e.downTime??\"未捕获\")",
+        "replace": "N(e.downTime??\"Не зафиксировано\")"
+      },
+      {
+        "find": "N(e.upTime??(e.interrupted?\"未捕获抬起\":\"按住中…\"))",
+        "replace": "N(e.upTime??(e.interrupted?\"Отпускание не поймано\":\"Удерживается…\"))"
+      },
+      {
+        "find": "colspan:\"6\",class:\"history-empty\"},\"按下任意键开始测试\"",
+        "replace": "colspan:\"6\",class:\"history-empty\"},\"Нажмите любую клавишу, чтобы начать тест\""
+      },
+      {
+        "find": "t[5]=de(\"span\",{class:\"stat-label\"},\"已测试\",-1)",
+        "replace": "t[5]=de(\"span\",{class:\"stat-label\"},\"Протестировано\",-1)"
+      },
+      {
+        "find": "t[6]=de(\"span\",{class:\"stat-label\"},\"总按键数\",-1)",
+        "replace": "t[6]=de(\"span\",{class:\"stat-label\"},\"Всего нажатий\",-1)"
+      },
+      {
+        "find": "t[7]=de(\"span\",{class:\"stat-label\"},\"总键数\",-1)",
+        "replace": "t[7]=de(\"span\",{class:\"stat-label\"},\"Всего клавиш\",-1)"
+      },
+      {
+        "find": "class:\"action-btn\",onClick:S},\"重置\"",
+        "replace": "class:\"action-btn\",onClick:S},\"Сбросить\""
+      },
+      {
+        "find": "class:\"stat-hint\"},\"由于浏览器 API 限制，部分按键无法触发\"",
+        "replace": "class:\"stat-hint\"},\"Из-за ограничений браузерного API часть клавиш может не срабатывать\""
+      },
+      {
+        "find": "class:\"mouse-heading\"},[de(\"h2\",null,\"鼠标测试\"),de(\"p\",null,\"检查按键响应、点击间隔与滚轮输入\")",
+        "replace": "class:\"mouse-heading\"},[de(\"h2\",null,\"Тест мыши\"),de(\"p\",null,\"Проверка отклика кнопок, интервала кликов и колеса прокрутки\")"
+      },
+      {
+        "find": "class:\"mouse-label\"},\"双击检测阈值\"",
+        "replace": "class:\"mouse-label\"},\"Порог двойного клика\""
+      },
+      {
+        "find": "class:\"action-btn\",onClick:ee},\"重置数据\"",
+        "replace": "class:\"action-btn\",onClick:ee},\"Сбросить данные\""
+      },
+      {
+        "find": "class:\"mouse-grid-cell label-cell\"},\"按键统计\"",
+        "replace": "class:\"mouse-grid-cell label-cell\"},\"Кнопка\""
+      },
+      {
+        "find": "class:\"mouse-grid-cell label-cell\"},\"按下次数\"",
+        "replace": "class:\"mouse-grid-cell label-cell\"},\"Нажатий\""
+      },
+      {
+        "find": "class:\"mouse-grid-cell label-cell\"},\"抬起次数\"",
+        "replace": "class:\"mouse-grid-cell label-cell\"},\"Отпусканий\""
+      },
+      {
+        "find": "class:\"mouse-grid-cell label-cell\"},\"最小按下间隔\"",
+        "replace": "class:\"mouse-grid-cell label-cell\"},\"Мин. интервал нажатий\""
+      },
+      {
+        "find": "class:\"mouse-grid-cell label-cell\"},\"最小按下-抬起\"",
+        "replace": "class:\"mouse-grid-cell label-cell\"},\"Мин. удержание\""
+      },
+      {
+        "find": "class:\"mouse-grid-cell label-cell\"},\"异常双击次数\"",
+        "replace": "class:\"mouse-grid-cell label-cell\"},\"Ложных дабл-кликов\""
+      },
+      {
+        "find": "class:\"extra-label\"},\"滚轮 ↑\"",
+        "replace": "class:\"extra-label\"},\"Колесо ↑\""
+      },
+      {
+        "find": "class:\"extra-label\"},\"滚轮 ↓\"",
+        "replace": "class:\"extra-label\"},\"Колесо ↓\""
+      },
+      {
+        "find": "t[21]=Y(\"已测试 \",-1)",
+        "replace": "t[21]=Y(\"Протестировано \",-1)"
+      },
+      {
+        "find": "t[22]=Y(\" / 5 个按键\",-1)",
+        "replace": "t[22]=Y(\" / 5 кнопок\",-1)"
+      },
+      {
+        "find": "de(\"strong\",null,\"在此区域点击、移动或滚动鼠标\"),de(\"span\",null,\"支持左键、中键、右键及前进 / 后退侧键\")",
+        "replace": "de(\"strong\",null,\"Нажимайте, двигайте или крутите колесо мыши в этой области\"),de(\"span\",null,\"Поддерживаются ЛКМ, СКМ, ПКМ и боковые кнопки «Вперёд» / «Назад»\")"
+      },
+      {
+        "find": "t[24]=Y(\"按键记录 \",-1)",
+        "replace": "t[24]=Y(\"Журнал нажатий \",-1)"
+      },
+      {
+        "find": "class:\"mouse-history-note\"},\"最新在前 · 最近 \"+N(200)+\" 条\"",
+        "replace": "class:\"mouse-history-note\"},\"Сначала новые · последние \"+N(200)"
+      },
+      {
+        "find": "de(\"th\",null,\"按键\"),de(\"th\",null,\"按下时间\"),de(\"th\",null,\"抬起时间\"),de(\"th\",null,\"按住时长\"),de(\"th\",{title:\"本次按下与上一次任意鼠标按键按下之间的时间\"},\"按下间隔\")",
+        "replace": "de(\"th\",null,\"Кнопка\"),de(\"th\",null,\"Нажата\"),de(\"th\",null,\"Отпущена\"),de(\"th\",null,\"Удержание\"),de(\"th\",{title:\"Интервал между текущим нажатием и предыдущим нажатием любой кнопки мыши\"},\"Интервал\")"
+      },
+      {
+        "find": "class:\"mouse-history-empty\"},\"在上方测试区域按下鼠标，记录将显示在这里\"",
+        "replace": "class:\"mouse-history-empty\"},\"Нажмите кнопку мыши в области выше — записи появятся здесь\""
+      },
+      {
+        "find": "t[27]=de(\"span\",null,\"鼠标坐标\",-1)",
+        "replace": "t[27]=de(\"span\",null,\"Координаты мыши\",-1)"
+      },
+      {
+        "find": "t[28]=de(\"span\",null,\"滚轮浮标\",-1)",
+        "replace": "t[28]=de(\"span\",null,\"Индикатор колеса\",-1)"
+      },
+      {
+        "find": "t[29]=de(\"span\",null,\"异常双击\",-1)",
+        "replace": "t[29]=de(\"span\",null,\"Ложный дабл-клик\",-1)"
+      },
+      {
+        "find": "N(H.value)+\" 次\"",
+        "replace": "N(H.value)+\" раз\""
+      },
+      {
+        "find": "\"两次按下间隔 < \"+N(I.value)+\" ms 时计为异常双击\"",
+        "replace": "\"Интервал < \"+N(I.value)+\" мс считается ложным дабл-кликом\""
+      },
+      {
+        "find": "class:\"hid-heading\"},[de(\"h2\",null,\"设备标识\"),de(\"p\",null,\"查看 HID 设备的厂商 ID 与产品 ID\")",
+        "replace": "class:\"hid-heading\"},[de(\"h2\",null,\"Идентификаторы устройств\"),de(\"p\",null,\"Просмотр VID и PID подключённых HID-устройств\")"
+      },
+      {
+        "find": "N(ae.value?\"可读取设备\":\"当前环境不支持 HID\")",
+        "replace": "N(ae.value?\"HID доступен\":\"HID не поддерживается\")"
+      },
+      {
+        "find": "N(ie.value?\"读取中…\":m(oe)?\"刷新设备\":\"选择设备\")",
+        "replace": "N(ie.value?\"Чтение…\":m(oe)?\"Обновить\":\"Выбрать устройство\")"
+      },
+      {
+        "find": "t[31]=Y(\"设备数量 \",-1)",
+        "replace": "t[31]=Y(\"Устройств \",-1)"
+      },
+      {
+        "find": "N(m(oe)?\"客户端 · 自动读取已连接设备\":\"网页端 · 仅显示已授权设备\")",
+        "replace": "N(m(oe)?\"Клиент · автопоиск подключённых устройств\":\"Веб · только разрешённые устройства\")"
+      },
+      {
+        "find": "N(ie.value?\"正在读取设备…\":ve.value?\"最后更新 \"+ve.value:\"尚未读取\")",
+        "replace": "N(ie.value?\"Чтение устройств…\":ve.value?\"Обновлено \"+ve.value:\"Не обновлялось\")"
+      },
+      {
+        "find": "de(\"th\",null,\"设备名称\"),de(\"th\",null,[Y(\"厂商 ID \"),de(\"span\",null,\"VID\")]),de(\"th\",null,[Y(\"产品 ID \"),de(\"span\",null,\"PID\")]),de(\"th\",null,\"操作\")",
+        "replace": "de(\"th\",null,\"Устройство\"),de(\"th\",null,[Y(\"Производитель \"),de(\"span\",null,\"VID\")]),de(\"th\",null,[Y(\"Продукт \"),de(\"span\",null,\"PID\")]),de(\"th\",null,\"Действия\")"
+      },
+      {
+        "find": "N(e.devices.length)+\" 个接口\"",
+        "replace": "N(e.devices.length)+\" интерф.\""
+      },
+      {
+        "find": "N(ne.value.devices.length)+\" 个接口\"",
+        "replace": "N(ne.value.devices.length)+\" интерф.\""
+      },
+      {
+        "find": "copied\"===re.value?\"已复制\":\"复制失败，重试\":\"复制\"",
+        "replace": "copied\"===re.value?\"Скопировано\":\"Ошибка, повтор\":\"Копировать\""
+      },
+      {
+        "find": "e.key?\"收起\":\"详情\"",
+        "replace": "e.key?\"Скрыть\":\"Детали\""
+      },
+      {
+        "find": "Y(\"正在读取设备…\")",
+        "replace": "Y(\"Чтение устройств…\")"
+      },
+      {
+        "find": "N(m(oe)?\"未发现 HID 设备\":\"还没有已授权的设备\")",
+        "replace": "N(m(oe)?\"HID-устройства не найдены\":\"Нет разрешённых устройств\")"
+      },
+      {
+        "find": "N(m(oe)?\"连接键盘、鼠标或接收器后，点击刷新。\":\"点击「选择设备」授权，即可查看 VID / PID。\")",
+        "replace": "N(m(oe)?\"Подключите клавиатуру, мышь или приёмник и нажмите «Обновить».\":\"Нажмите «Выбрать устройство», чтобы посмотреть VID / PID.\")"
+      },
+      {
+        "find": "Y(\"当前环境不支持 HID，请使用 ATK HUB 客户端或支持 WebHID 的桌面浏览器。\")",
+        "replace": "Y(\"Текущая среда не поддерживает HID. Используйте клиент ATK HUB или браузер с WebHID.\")"
+      },
+      {
+        "find": "N(\"copied\"===re.value?\"设备标识已复制\":\"failed\"===re.value?\"复制失败，请重试\":\"\")",
+        "replace": "N(\"copied\"===re.value?\"Идентификатор скопирован\":\"failed\"===re.value?\"Ошибка копирования — повторите\":\"\")"
+      },
+      {
+        "find": "t[33]=Y(\" · 接口详情 \",-1)",
+        "replace": "t[33]=Y(\" · Интерфейсы \",-1)"
+      },
+      {
+        "find": "title:e.productName||\"未知设备\"},N(e.productName||\"未知设备\")",
+        "replace": "title:e.productName||\"Неизвестное устройство\"},N(e.productName||\"Неизвестное устройство\")"
+      },
+      {
+        "find": "iT({type:\"warning\",title:\"关闭精选推荐\",message:\"关闭此次精选推荐，您可以在设置页面永久开启或关闭精选推荐\",showCancelButton:!0,confirmButtonText:\"关闭\",cancelButtonText:\"取消\"})",
+        "replace": "iT({type:\"warning\",title:\"Скрыть рекомендацию\",message:\"Скрыть эту рекомендацию? Навсегда включить или отключить блок можно в настройках.\",showCancelButton:!0,confirmButtonText:\"Скрыть\",cancelButtonText:\"Отмена\"})"
+      },
+      {
+        "find": "name:\"赛博脉冲\",description:\"频谱与粒子交织的赛博朋克风格，适合 FPS 和竞技游戏\"",
+        "replace": "name:\"Киберпульс\",description:\"Киберпанк-стиль со спектром и частицами для FPS и киберспорта\""
+      },
+      {
+        "find": "type:I8e.BREATHING,name:\"赛博呼吸\"",
+        "replace": "type:I8e.BREATHING,name:\"Кибердыхание\""
+      },
+      {
+        "find": "type:I8e.LIGHTNING,name:\"脉冲闪电\"",
+        "replace": "type:I8e.LIGHTNING,name:\"Импульсная молния\""
+      },
+      {
+        "find": "name:\"火焰风暴\",description:\"频谱与粒子的火焰组合，适合激烈对战场景\"",
+        "replace": "name:\"Огненный шторм\",description:\"Спектр и пламенные частицы для динамичных сражений\""
+      },
+      {
+        "find": "type:I8e.REACTIVE,name:\"火焰响应\"",
+        "replace": "type:I8e.REACTIVE,name:\"Огненный отклик\""
+      },
+      {
+        "find": "type:I8e.LIGHTNING,name:\"风暴闪电\"",
+        "replace": "type:I8e.LIGHTNING,name:\"Грозовая молния\""
+      },
+      {
+        "find": "name:\"矩阵代码\",description:\"经典矩阵雨效果搭配蛇形流动，编程和科技感十足\"",
+        "replace": "name:\"Матрица\",description:\"Классический цифровой дождь и бегущая змейка\""
+      },
+      {
+        "find": "type:I8e.MATRIX,name:\"矩阵雨\"",
+        "replace": "type:I8e.MATRIX,name:\"Цифровой дождь\""
+      },
+      {
+        "find": "type:I8e.SNAKE,name:\"代码蛇\"",
+        "replace": "type:I8e.SNAKE,name:\"Змейка\""
+      },
+      {
+        "find": "name:\"雷霆万钧\",description:\"频谱与线条搭配闪电灯效，高能时刻的视觉冲击\"",
+        "replace": "name:\"Удар молнии\",description:\"Спектр, линии и вспышки молнии для ярких моментов\""
+      },
+      {
+        "find": "type:I8e.LIGHTNING,name:\"雷霆闪电\"",
+        "replace": "type:I8e.LIGHTNING,name:\"Молния\""
+      },
+      {
+        "find": "type:I8e.REACTIVE,name:\"雷霆响应\"",
+        "replace": "type:I8e.REACTIVE,name:\"Отклик грозы\""
+      },
+      {
+        "find": "name:\"频谱派对\",description:\"频谱柱 + 脉冲环动画配合频谱映射灯效，低中高频分色\"",
+        "replace": "name:\"Спектр-вечеринка\",description:\"Столбцы спектра и пульсирующие кольца с разделением частот\""
+      },
+      {
+        "find": "type:I8e.SPECTRUM,name:\"频谱映射\"",
+        "replace": "type:I8e.SPECTRUM,name:\"Спектральная карта\""
+      },
+      {
+        "find": "name:\"心跳节拍\",description:\"色彩浪潮 + 粒子爆炸配合节拍脉冲灯效，跟着鼓点闪\"",
+        "replace": "name:\"Ритм сердца\",description:\"Цветовые волны, частицы и импульсы в такт басам\""
+      },
+      {
+        "find": "type:I8e.PULSE,name:\"节拍脉冲\"",
+        "replace": "type:I8e.PULSE,name:\"Импульс ритма\""
+      },
+      {
+        "find": "ymt(\"mono-white\",\"纯白\"",
+        "replace": "ymt(\"mono-white\",\"Белый\""
+      },
+      {
+        "find": "ymt(\"mono-red\",\"炽红\"",
+        "replace": "ymt(\"mono-red\",\"Алый\""
+      },
+      {
+        "find": "ymt(\"mono-blue\",\"科技蓝\"",
+        "replace": "ymt(\"mono-blue\",\"Синий\""
+      },
+      {
+        "find": "ymt(\"mono-cyan\",\"青色\"",
+        "replace": "ymt(\"mono-cyan\",\"Голубой\""
+      },
+      {
+        "find": "ymt(\"mono-green\",\"翠绿\"",
+        "replace": "ymt(\"mono-green\",\"Зелёный\""
+      },
+      {
+        "find": "ymt(\"mono-purple\",\"紫色\"",
+        "replace": "ymt(\"mono-purple\",\"Фиолетовый\""
+      },
+      {
+        "find": "ymt(\"mono-orange\",\"橙色\"",
+        "replace": "ymt(\"mono-orange\",\"Оранжевый\""
+      },
+      {
+        "find": "ymt(\"mono-pink\",\"粉色\"",
+        "replace": "ymt(\"mono-pink\",\"Розовый\""
+      },
+      {
+        "find": "ymt(\"mono-yellow\",\"金黄\"",
+        "replace": "ymt(\"mono-yellow\",\"Золотой\""
+      },
+      {
+        "find": "ymt(\"mono-magenta\",\"品红\"",
+        "replace": "ymt(\"mono-magenta\",\"Пурпурный\""
+      },
+      {
+        "find": "ymt(\"duo-fire\",\"火焰\"",
+        "replace": "ymt(\"duo-fire\",\"Пламя\""
+      },
+      {
+        "find": "ymt(\"duo-ocean\",\"海洋\"",
+        "replace": "ymt(\"duo-ocean\",\"Океан\""
+      },
+      {
+        "find": "ymt(\"duo-aurora\",\"极光\"",
+        "replace": "ymt(\"duo-aurora\",\"Аврора\""
+      },
+      {
+        "find": "ymt(\"duo-sunset\",\"日落\"",
+        "replace": "ymt(\"duo-sunset\",\"Закат\""
+      },
+      {
+        "find": "ymt(\"duo-forest\",\"森林\"",
+        "replace": "ymt(\"duo-forest\",\"Лес\""
+      },
+      {
+        "find": "ymt(\"duo-candy\",\"糖果\"",
+        "replace": "ymt(\"duo-candy\",\"Конфеты\""
+      },
+      {
+        "find": "ymt(\"duo-neon\",\"霓虹\"",
+        "replace": "ymt(\"duo-neon\",\"Неон\""
+      },
+      {
+        "find": "ymt(\"duo-ice\",\"冰霜\"",
+        "replace": "ymt(\"duo-ice\",\"Лёд\""
+      },
+      {
+        "find": "ymt(\"duo-mint\",\"薄荷\"",
+        "replace": "ymt(\"duo-mint\",\"Мята\""
+      },
+      {
+        "find": "ymt(\"duo-cyber\",\"赛博\"",
+        "replace": "ymt(\"duo-cyber\",\"Киберпанк\""
+      },
+      {
+        "find": "ymt(\"tri-rainbow-warm\",\"暖虹\"",
+        "replace": "ymt(\"tri-rainbow-warm\",\"Тёплая радуга\""
+      },
+      {
+        "find": "ymt(\"tri-rainbow-cool\",\"冷虹\"",
+        "replace": "ymt(\"tri-rainbow-cool\",\"Холодная радуга\""
+      },
+      {
+        "find": "ymt(\"tri-galaxy\",\"银河\"",
+        "replace": "ymt(\"tri-galaxy\",\"Галактика\""
+      },
+      {
+        "find": "ymt(\"tri-party\",\"派对\"",
+        "replace": "ymt(\"tri-party\",\"Вечеринка\""
+      },
+      {
+        "find": "ymt(\"tri-lava\",\"熔岩\"",
+        "replace": "ymt(\"tri-lava\",\"Лава\""
+      },
+      {
+        "find": "[{label:\"预设\",value:\"list\"}]",
+        "replace": "[{label:\"Пресеты\",value:\"list\"}]"
+      },
+      {
+        "find": "[{label:\"全部\",value:\"all\"}]",
+        "replace": "[{label:\"Все\",value:\"all\"}]"
+      },
+      {
+        "find": "function A(e){const t=e||\"默认\"",
+        "replace": "function A(e){const t=e||\"По умолчанию\""
+      },
+      {
+        "find": "UQe.error(\"该预设与当前键盘布局不兼容\")",
+        "replace": "UQe.error(\"Этот пресет несовместим с раскладкой текущей клавиатуры\")"
+      },
+      {
+        "find": "title:\"加载预设\",message:\"正在下载预设配置…\"",
+        "replace": "title:\"Загрузка пресета\",message:\"Скачивание конфигурации…\""
+      },
+      {
+        "find": "UQe.error(\"预设数据不完整\")",
+        "replace": "UQe.error(\"Данные пресета неполные\")"
+      },
+      {
+        "find": "UQe.error(\"预设配置加载失败\")",
+        "replace": "UQe.error(\"Не удалось загрузить пресет\")"
+      },
+      {
+        "find": "title:`应用「${e.title}」`,message:\"将覆盖当前自定义灯效颜色，是否继续？\",confirmButtonText:\"确认\",cancelButtonText:\"取消\"",
+        "replace": "title:`Применить «${e.title}»`,message:\"Текущие пользовательские цвета подсветки будут перезаписаны. Продолжить?\",confirmButtonText:\"Применить\",cancelButtonText:\"Отмена\""
+      },
+      {
+        "find": "N(e.desc||\"自定义灯效预设\")",
+        "replace": "N(e.desc||\"Пользовательский пресет подсветки\")"
+      },
+      {
+        "find": "N(e.category||\"默认\")",
+        "replace": "N(e.category||\"По умолчанию\")"
+      },
+      {
+        "find": "class:\"empty-text\"},\"暂无可用预设\"",
+        "replace": "class:\"empty-text\"},\"Нет доступных пресетов\""
+      },
+      {
+        "find": "{target:\"boot\",title:\"开机界面自定义\"",
+        "replace": "{target:\"boot\",title:\"Экран загрузки\""
+      },
+      {
+        "find": "{target:\"sleep\",title:\"休眠界面自定义\"",
+        "replace": "{target:\"sleep\",title:\"Экран сна\""
+      },
+      {
+        "find": "e.name=\"已缓存的设备图片\"",
+        "replace": "e.name=\"Кэшированное изображение\""
+      },
+      {
+        "find": "throw new Error(\"设备未配置屏幕图片功能\")",
+        "replace": "throw new Error(\"Устройство не поддерживает загрузку изображений на экран\")"
+      },
+      {
+        "find": "throw new Error(\"无法显示设备图片\")",
+        "replace": "throw new Error(\"Не удалось отобразить изображение устройства\")"
+      },
+      {
+        "find": "e.name=\"设备当前图片\"",
+        "replace": "e.name=\"Текущее изображение\""
+      },
+      {
+        "find": "e.error=\"暂时无法获取图片，请重试。你也可以直接选择图片上传。\"",
+        "replace": "e.error=\"Не удалось получить изображение — повторите попытку или выберите файл вручную.\""
+      },
+      {
+        "find": "||\"裁切图片.png\"",
+        "replace": "||\"cropped.png\""
+      },
+      {
+        "find": "new Error(\"图片读取失败，请重新选择\")",
+        "replace": "new Error(\"Не удалось прочитать изображение — выберите другой файл\")"
+      },
+      {
+        "find": "throw new Error(\"请选择尺寸为 320×172 的图片\")",
+        "replace": "throw new Error(\"Выберите изображение размером 320×172\")"
+      },
+      {
+        "find": "throw new Error(\"无法处理图片，请重试\")",
+        "replace": "throw new Error(\"Не удалось обработать изображение — повторите попытку\")"
+      },
+      {
+        "find": ":\"图片读取失败\"",
+        "replace": ":\"Не удалось прочитать изображение\""
+      },
+      {
+        "find": "new Error(\"默认图片加载失败，请重试\")",
+        "replace": "new Error(\"Не удалось загрузить стандартное изображение\")"
+      },
+      {
+        "find": "throw new Error(\"默认图片尺寸不正确\")",
+        "replace": "throw new Error(\"Неверный размер стандартного изображения\")"
+      },
+      {
+        "find": "throw new Error(\"无法处理默认图片，请重试\")",
+        "replace": "throw new Error(\"Не удалось обработать стандартное изображение\")"
+      },
+      {
+        "find": "e.name=i?\"默认图片\":\"已保存的设备图片\"",
+        "replace": "e.name=i?\"Стандартное изображение\":\"Сохранённое изображение\""
+      },
+      {
+        "find": "e.error=\"设置失败，请检查设备连接后重试。\"",
+        "replace": "e.error=\"Ошибка установки — проверьте подключение и повторите попытку.\""
+      },
+      {
+        "find": "class:\"title\"},\"屏幕图片自定义\"",
+        "replace": "class:\"title\"},\"Изображение на экране\""
+      },
+      {
+        "find": "t[3]=[Y(\"恢复默认\",-1)",
+        "replace": "t[3]=[Y(\"Сбросить\",-1)"
+      },
+      {
+        "find": "alt:e.title+\"预览\"",
+        "replace": "alt:e.title+\" — предпросмотр\""
+      },
+      {
+        "find": "Y(\"选择图片\",-1),de(\"span\",null,\"支持 PNG / JPG\",-1)",
+        "replace": "Y(\"Выбрать фото\",-1),de(\"span\",null,\"PNG / JPG\",-1)"
+      },
+      {
+        "find": "he(\"span\",lJe,\"更换图片\")",
+        "replace": "he(\"span\",lJe,\"Заменить\")"
+      },
+      {
+        "find": "\"aria-label\":\"选择\"+e.title+\"图片\"",
+        "replace": "\"aria-label\":\"Выбрать: \"+e.title"
+      },
+      {
+        "find": "ip({type:\"error\",message:\"请选择 PNG / JPG / JPEG 静态图片\"})",
+        "replace": "ip({type:\"error\",message:\"Выберите статическое изображение PNG / JPG / JPEG\"})"
+      },
+      {
+        "find": "t[5]=[Y(\" 加载设备图片 \",-1)",
+        "replace": "t[5]=[Y(\" Считать с устройства \",-1)"
+      },
+      {
+        "find": "N(\"uploading\"===e.status?\"上传中\":\"上传图片\")",
+        "replace": "N(\"uploading\"===e.status?\"Загрузка…\":\"Загрузить\")"
+      },
+      {
+        "find": "he(\"span\",uJe,\"设置成功\")",
+        "replace": "he(\"span\",uJe,\"Установлено\")"
+      },
+      {
+        "find": "class:\"transfer-title\"},\"加载设备图片\"",
+        "replace": "class:\"transfer-title\"},\"Чтение изображения\""
+      },
+      {
+        "find": "de(\"span\",null,\"加载需要一些时间，期间可能影响鼠标操作，建议在空闲时进行。\",-1)",
+        "replace": "de(\"span\",null,\"Операция займёт немного времени и может кратковременно повлиять на отклик.\",-1)"
+      },
+      {
+        "find": "t[6]=[Y(\"暂不加载\",-1)",
+        "replace": "t[6]=[Y(\"Позже\",-1)"
+      },
+      {
+        "find": "t[7]=[Y(\"开始加载\",-1)",
+        "replace": "t[7]=[Y(\"Начать\",-1)"
+      },
+      {
+        "find": "class:\"transfer-title\"},\"正在传输，请耐心等待\"",
+        "replace": "class:\"transfer-title\"},\"Передача, подождите…\""
+      },
+      {
+        "find": "N(\"reading\"===p.value.status?\"正在读取\":p.value.preparing?\"正在准备设备\":\"正在上传\")",
+        "replace": "N(\"reading\"===p.value.status?\"Чтение…\":p.value.preparing?\"Подготовка устройства…\":\"Отправка…\")"
+      },
+      {
+        "find": "\"aria-label\":\"图片传输进度\"",
+        "replace": "\"aria-label\":\"Прогресс передачи изображения\""
+      },
+      {
+        "find": "class:\"transfer-hint\"},\"请勿断开设备或离开当前页面\"",
+        "replace": "class:\"transfer-hint\"},\"Не отключайте устройство и не закрывайте страницу\""
+      },
+      {
+        "find": "title:\"裁切屏幕图片 · 320 × 172\"",
+        "replace": "title:\"Обрезка изображения · 320 × 172\""
+      },
+      {
+        "find": "\"aria-label\":`第 ${n+1} 行，第 ${t+1} 列`",
+        "replace": "\"aria-label\":`Строка ${n+1}, столбец ${t+1}`"
+      },
+      {
+        "find": "filters:[{name:\"点阵作品\",extensions:[\"dotart\"]}]",
+        "replace": "filters:[{name:\"Пиксель-арт\",extensions:[\"dotart\"]}]"
+      },
+      {
+        "find": "throw new Error(\"导出失败，未获取到保存路径。\")",
+        "replace": "throw new Error(\"Не удалось экспортировать: путь сохранения не получен.\")"
+      },
+      {
+        "find": "throw new Error(\"文件不能超过 10 MB。\")",
+        "replace": "throw new Error(\"Размер файла не должен превышать 10 МБ.\")"
+      },
+      {
+        "find": "throw new Error(\"文件不是有效的点阵作品文件。\")",
+        "replace": "throw new Error(\"Некорректный файл пиксель-арта.\")"
+      },
+      {
+        "find": "throw new Error(\"点阵作品文件格式无效。\")",
+        "replace": "throw new Error(\"Неверный формат файла пиксель-арта.\")"
+      },
+      {
+        "find": "throw new Error(\"不支持的点阵作品文件版本。\")",
+        "replace": "throw new Error(\"Неподдерживаемая версия файла пиксель-арта.\")"
+      },
+      {
+        "find": "throw new Error(\"不支持的点阵作品文件格式。\")",
+        "replace": "throw new Error(\"Неподдерживаемый формат файла пиксель-арта.\")"
+      },
+      {
+        "find": "throw new Error(\"点阵作品文件已损坏或密钥不匹配，无法导入。\")",
+        "replace": "throw new Error(\"Файл повреждён или не подходит ключ — импорт невозможен.\")"
+      },
+      {
+        "find": "throw new Error(\"GIF 动画导入仅支持 ATK HUB 客户端。\")",
+        "replace": "throw new Error(\"Импорт GIF доступен только в настольном клиенте ATK HUB.\")"
+      },
+      {
+        "find": "da()?\"请选择点阵作品、旧版 JSON、PNG、JPEG、WebP 图片或 GIF 动画。\":\"请选择点阵作品、旧版 JSON 或 PNG、JPEG、WebP 图片。\"",
+        "replace": "da()?\"Выберите файл пиксель-арта, JSON, PNG, JPEG, WebP или GIF.\":\"Выберите файл пиксель-арта, JSON, PNG, JPEG или WebP.\""
+      },
+      {
+        "find": "||\"导入图片\",frames:",
+        "replace": "||\"Импорт изображения\",frames:"
+      },
+      {
+        "find": "||\"点阵屏通信失败，请检查连接。\"",
+        "replace": "||\"Ошибка связи с матричным экраном — проверьте подключение.\""
+      },
+      {
+        "find": "throw new Error(\"设备未提供受支持的点阵 HID 输出报告。\")",
+        "replace": "throw new Error(\"Устройство не поддерживает нужный HID-отчёт для матрицы.\")"
+      },
+      {
+        "find": "throw new Error(\"请更新并重启 ATK HUB 客户端以使用后台点阵播放。\")",
+        "replace": "throw new Error(\"Обновите и перезапустите ATK HUB для фонового воспроизведения.\")"
+      },
+      {
+        "find": "throw new Error(\"动态动画仅支持 ATK HUB 客户端。\")",
+        "replace": "throw new Error(\"Анимации доступны только в настольном клиенте ATK HUB.\")"
+      },
+      {
+        "find": "throw new Error(\"请先启动点阵屏会话。\")",
+        "replace": "throw new Error(\"Сначала запустите сессию матричного экрана.\")"
+      },
+      {
+        "find": "class:\"dot-studio\",\"aria-label\":\"点阵工作室\"",
+        "replace": "class:\"dot-studio\",\"aria-label\":\"Пиксель-студия\""
+      },
+      {
+        "find": "class:\"editor-panel\",\"aria-label\":\"自定义帧编辑\"",
+        "replace": "class:\"editor-panel\",\"aria-label\":\"Редактор кадра\""
+      },
+      {
+        "find": "class:\"timeline\",\"aria-label\":\"动画时间轴\"",
+        "replace": "class:\"timeline\",\"aria-label\":\"Шкала анимации\""
+      },
+      {
+        "find": "class:\"preview-column\",\"aria-label\":\"实时预览\"",
+        "replace": "class:\"preview-column\",\"aria-label\":\"Предпросмотр\""
+      },
+      {
+        "find": "nVe=[[\"爱心\",",
+        "replace": "nVe=[[\"Сердце\","
+      },
+      {
+        "find": "[\"番茄\",",
+        "replace": "[\"Помидор\","
+      },
+      {
+        "find": "[\"笑脸\",",
+        "replace": "[\"Смайл\","
+      },
+      {
+        "find": "[\"猫咪\",",
+        "replace": "[\"Котик\","
+      },
+      {
+        "find": "[\"咖啡\",",
+        "replace": "[\"Кофе\","
+      },
+      {
+        "find": "[\"月亮\",",
+        "replace": "[\"Луна\","
+      },
+      {
+        "find": "[\"闪电\",",
+        "replace": "[\"Молния\","
+      },
+      {
+        "find": "[\"花朵\",",
+        "replace": "[\"Цветок\","
+      },
+      {
+        "find": "[\"完成\",",
+        "replace": "[\"Галочка\","
+      },
+      {
+        "find": "[\"星星\",",
+        "replace": "[\"Звезда\","
+      },
+      {
+        "find": "[\"蘑菇\",",
+        "replace": "[\"Гриб\","
+      },
+      {
+        "find": "[\"幽灵\",",
+        "replace": "[\"Призрак\","
+      },
+      {
+        "find": "[\"机器人\",",
+        "replace": "[\"Робот\","
+      },
+      {
+        "find": "[\"樱桃\",",
+        "replace": "[\"Вишня\","
+      },
+      {
+        "find": "[\"山峰\",",
+        "replace": "[\"Горы\","
+      },
+      {
+        "find": "[\"音符\",",
+        "replace": "[\"Нота\","
+      },
+      {
+        "find": "[\"蝴蝶\",",
+        "replace": "[\"Бабочка\","
+      },
+      {
+        "find": "[\"小鱼\",",
+        "replace": "[\"Рыбка\","
+      },
+      {
+        "find": "[\"皇冠\",",
+        "replace": "[\"Корона\","
+      },
+      {
+        "find": "[\"钻石\",",
+        "replace": "[\"Алмаз\","
+      },
+      {
+        "find": "[\"火箭\",",
+        "replace": "[\"Ракета\","
+      },
+      {
+        "find": "[\"仙人掌\",",
+        "replace": "[\"Кактус\","
+      },
+      {
+        "find": "[\"西瓜\",",
+        "replace": "[\"Арбуз\","
+      },
+      {
+        "find": "[\"礼物\",",
+        "replace": "[\"Подарок\","
+      },
+      {
+        "find": "[\"小狗\",",
+        "replace": "[\"Щенок\","
+      },
+      {
+        "find": "[\"雪花\",",
+        "replace": "[\"Снежинка\","
+      },
+      {
+        "find": "[\"熊猫\",",
+        "replace": "[\"Панда\","
+      },
+      {
+        "find": "[\"行星\",",
+        "replace": "[\"Планета\","
+      },
+      {
+        "find": "[\"手柄\",",
+        "replace": "[\"Геймпад\","
+      },
+      {
+        "find": "[\"沙漏\",",
+        "replace": "[\"Песочные часы\","
+      },
+      {
+        "find": "name:\"闪电呼吸\"",
+        "replace": "name:\"Дыхание молнии\""
+      },
+      {
+        "find": "name:\"心跳呼吸\"",
+        "replace": "name:\"Пульс сердца\""
+      },
+      {
+        "find": "name:\"像素雨\"",
+        "replace": "name:\"Пиксельный дождь\""
+      },
+      {
+        "find": "cVe(\"往返扫描\"",
+        "replace": "cVe(\"Сканер\""
+      },
+      {
+        "find": "cVe(\"环绕彗星\"",
+        "replace": "cVe(\"Комета\""
+      },
+      {
+        "find": "cVe(\"涟漪\"",
+        "replace": "cVe(\"Рябь\""
+      },
+      {
+        "find": "cVe(\"霓虹棋盘\"",
+        "replace": "cVe(\"Неоновая шахматка\""
+      },
+      {
+        "find": "cVe(\"跳动火苗\"",
+        "replace": "cVe(\"Огонёк\""
+      },
+      {
+        "find": "cVe(\"弹跳光点\"",
+        "replace": "cVe(\"Прыгающая точка\""
+      },
+      {
+        "find": "cVe(\"星光闪烁\"",
+        "replace": "cVe(\"Мерцание звёзд\""
+      },
+      {
+        "find": "cVe(\"海浪\"",
+        "replace": "cVe(\"Морская волна\""
+      },
+      {
+        "find": "cVe(\"旋转雷达\"",
+        "replace": "cVe(\"Радар\""
+      },
+      {
+        "find": "cVe(\"跃动音柱\"",
+        "replace": "cVe(\"Эквалайзер\""
+      },
+      {
+        "find": "cVe(\"双向穿梭\"",
+        "replace": "cVe(\"Встречные огни\""
+      },
+      {
+        "find": "cVe(\"飘落雪点\"",
+        "replace": "cVe(\"Снегопад\""
+      },
+      {
+        "find": "cVe(\"极光飘带\"",
+        "replace": "cVe(\"Северное сияние\""
+      },
+      {
+        "find": "cVe(\"流星划过\"",
+        "replace": "cVe(\"Метеор\""
+      },
+      {
+        "find": "cVe(\"旋转风车\"",
+        "replace": "cVe(\"Ветряная мельница\""
+      },
+      {
+        "find": "cVe(\"花瓣绽放\"",
+        "replace": "cVe(\"Цветение\""
+      },
+      {
+        "find": "cVe(\"双螺旋\"",
+        "replace": "cVe(\"Двойная спираль\""
+      },
+      {
+        "find": "[{label:\"板载 1\",value:0},{label:\"板载 2\",value:1},{label:\"板载 3\",value:2},{label:\"板载 4\",value:3}]",
+        "replace": "[{label:\"Профиль 1\",value:0},{label:\"Профиль 2\",value:1},{label:\"Профиль 3\",value:2},{label:\"Профиль 4\",value:3}]"
+      },
+      {
+        "find": "I=ye(()=>p.value?\"网吧模式设置\":\"网吧模式验证\")",
+        "replace": "I=ye(()=>p.value?\"Режим интернет-кафе\":\"Проверка режима интернет-кафе\")"
+      },
+      {
+        "find": "D=ye(()=>A.value?\"新版\":\"旧版\")",
+        "replace": "D=ye(()=>A.value?\"Новая\":\"Старая\")"
+      },
+      {
+        "find": "R=ye(()=>A.value?\"可在板载 1~4 中任选\":\"重启后将板载配置恢复出厂设置\")",
+        "replace": "R=ye(()=>A.value?\"Можно выбрать профиль 1–4\":\"Сброс встроенного профиля при перезагрузке\")"
+      },
+      {
+        "find": "T.value?`已开启，重启后恢复板载 ${_.value+1}`:`将保存板载 ${S.value+1}，重启后自动恢复`",
+        "replace": "T.value?`Включено: после перезагрузки восстановится профиль ${_.value+1}`:`Сохранить профиль ${S.value+1} для автовосстановления`"
+      },
+      {
+        "find": "T.value?\"已开启，重启后板载配置恢复出厂设置\":\"开启后，重启将使板载配置恢复出厂设置\":\"此设备不支持\"",
+        "replace": "T.value?\"Включено: при перезагрузке настройки сбрасываются\":\"При перезагрузке настройки будут сбрасываться\":\"Не поддерживается\""
+      },
+      {
+        "find": "ip({type:\"error\",message:\"获取网吧模式状态失败\"})",
+        "replace": "ip({type:\"error\",message:\"Не удалось получить статус режима\"})"
+      },
+      {
+        "find": "E.value?`确定备份板载 ${S.value+1} 并开启网吧模式吗？`:\"开启后，每次重启都会将板载配置恢复出厂设置，确定开启网吧模式吗？\"",
+        "replace": "E.value?`Создать копию профиля ${S.value+1} и включить режим интернет-кафе?`:\"После включения настройки будут сбрасываться при каждой перезагрузке. Включить?\""
+      },
+      {
+        "find": "iT({title:\"开启网吧模式\",message:e,showCancelButton:!0,confirmButtonText:\"确定\",cancelButtonText:\"取消\",type:\"warning\"})",
+        "replace": "iT({title:\"Включить режим\",message:e,showCancelButton:!0,confirmButtonText:\"Включить\",cancelButtonText:\"Отмена\",type:\"warning\"})"
+      },
+      {
+        "find": "title:\"关闭网吧模式\",message:E.value?\"关闭后将清除已保存的备份，确定吗？\":\"关闭后，重启将不再自动恢复板载配置的出厂设置，确定关闭网吧模式吗？\",showCancelButton:!0,confirmButtonText:\"确定\",cancelButtonText:\"取消\"",
+        "replace": "title:\"Отключить режим\",message:E.value?\"Сохранённая резервная копия будет удалена. Продолжить?\":\"Автосброс при перезагрузке отключится. Продолжить?\",showCancelButton:!0,confirmButtonText:\"Отключить\",cancelButtonText:\"Отмена\""
+      },
+      {
+        "find": "||\"设置网吧模式失败，请重试\"",
+        "replace": "||\"Не удалось изменить режим — повторите попытку\""
+      },
+      {
+        "find": "message:\"设置网吧模式失败，请重试\"",
+        "replace": "message:\"Не удалось изменить режим — повторите попытку\""
+      },
+      {
+        "find": "message:e?c?`已开启，重启后恢复板载 ${r+1}`:\"已开启，重启后板载配置恢复出厂设置\":c?\"已关闭，备份已清除\":\"网吧模式已关闭\"",
+        "replace": "message:e?c?`Включено: восстановление профиля ${r+1}`:\"Включено: сброс при перезагрузке\":c?\"Выключено, копия удалена\":\"Режим отключён\""
+      },
+      {
+        "find": "class:\"ml-[8px] text-[14px]\"},\"加载中...\"",
+        "replace": "class:\"ml-[8px] text-[14px]\"},\"Загрузка…\""
+      },
+      {
+        "find": "class:\"text-[14px] font-[500]\"},\"功能状态\"),de(\"div\",{class:\"text-[12px] text-[--color-text-hint-60]\"},\"此键盘是否支持网吧模式\"",
+        "replace": "class:\"text-[14px] font-[500]\"},\"Статус функции\"),de(\"div\",{class:\"text-[12px] text-[--color-text-hint-60]\"},\"Поддержка режима интернет-кафе\""
+      },
+      {
+        "find": "N(x.value?\"支持\":\"不支持\")",
+        "replace": "N(x.value?\"Поддерживается\":\"Не поддерживается\")"
+      },
+      {
+        "find": "class:\"text-[14px] font-[500]\"},\"固件版本\",-1",
+        "replace": "class:\"text-[14px] font-[500]\"},\"Версия прошивки\",-1"
+      },
+      {
+        "find": "class:\"mode-action-card__step-title\"},\"选择要备份的板载\"",
+        "replace": "class:\"mode-action-card__step-title\"},\"Выберите профиль для копии\""
+      },
+      {
+        "find": "t[9]=[Y(\" 预览 \",-1)",
+        "replace": "t[9]=[Y(\" Просмотр \",-1)"
+      },
+      {
+        "find": "class:\"mode-action-card__step-title\"},\"开启网吧模式\",-1",
+        "replace": "class:\"mode-action-card__step-title\"},\"Включить режим\",-1"
+      },
+      {
+        "find": "he(\"div\",fRt,\"开启网吧模式\")",
+        "replace": "he(\"div\",fRt,\"Включить режим\")"
+      },
+      {
+        "find": "class:\"text-[14px] text-[--color-text-hint-60]\"},\"请输入管理员密码\"",
+        "replace": "class:\"text-[14px] text-[--color-text-hint-60]\"},\"Введите пароль администратора\""
+      },
+      {
+        "find": "placeholder:\"请输入密码\"",
+        "replace": "placeholder:\"Введите пароль\""
+      },
+      {
+        "find": "label:\"记住密码\"",
+        "replace": "label:\"Запомнить пароль\""
+      },
+      {
+        "find": "he(\"div\",nRt,\"密码错误，请重试\")",
+        "replace": "he(\"div\",nRt,\"Неверный пароль — повторите\")"
+      },
+      {
+        "find": "t[13]=[Y(\" 确定 \",-1)",
+        "replace": "t[13]=[Y(\" ОК \",-1)"
+      },
+      {
+        "find": "throw new Error(\"读取设备配置失败\")",
+        "replace": "throw new Error(\"Не удалось прочитать конфигурацию устройства\")"
+      },
+      {
+        "find": "return a.profileNames[e]||`板载 ${e+1}`",
+        "replace": "return a.profileNames[e]||`Профиль ${e+1}`"
+      },
+      {
+        "find": "text:`正在切回${u(e)}…`",
+        "replace": "text:`Возврат к «${u(e)}»…`"
+      },
+      {
+        "find": "||\"切回原板载失败\"",
+        "replace": "||\"Не удалось вернуться к исходному профилю\""
+      },
+      {
+        "find": "e===s.value?`正在使用${a}，可直接预览`:`正在使用${a}，预览${t}需先切换`",
+        "replace": "e===s.value?`Активен «${a}» — доступен просмотр`:`Активен «${a}»; для просмотра «${t}» нужно переключиться`"
+      },
+      {
+        "find": "ip({type:\"warning\",message:\"当前设备不支持配置预览\"})",
+        "replace": "ip({type:\"warning\",message:\"Предпросмотр профиля не поддерживается\"})"
+      },
+      {
+        "find": "ip({type:\"warning\",message:\"仅可预览当前正在使用的板载\"})",
+        "replace": "ip({type:\"warning\",message:\"Можно просматривать только активный профиль\"})"
+      },
+      {
+        "find": "ip({type:\"warning\",message:\"当前设备不支持切换板载\"})",
+        "replace": "ip({type:\"warning\",message:\"Переключение профилей не поддерживается\"})"
+      },
+      {
+        "find": "title:\"预览配置\",message:`需先切换到${u(t)}才能预览，关闭后会切回${u(s.value)}。继续吗？`,showCancelButton:!0,confirmButtonText:\"切换并预览\",cancelButtonText:\"取消\"",
+        "replace": "title:\"Просмотр профиля\",message:`Для просмотра нужно переключиться на «${u(t)}». После закрытия вернёмся на «${u(s.value)}». Продолжить?`,showCancelButton:!0,confirmButtonText:\"Переключить\",cancelButtonText:\"Отмена\""
+      },
+      {
+        "find": "text:c?\"正在切换板载…\":\"正在加载…\"",
+        "replace": "text:c?\"Переключение профиля…\":\"Загрузка…\""
+      },
+      {
+        "find": "throw new Error(\"无法获取板载配置数据\")",
+        "replace": "throw new Error(\"Не удалось получить данные встроенного профиля\")"
+      },
+      {
+        "find": "o.value=`${u(t)} 预览`",
+        "replace": "o.value=`${u(t)} — просмотр`"
+      },
+      {
+        "find": "||\"加载预览失败\"",
+        "replace": "||\"Не удалось загрузить предпросмотр\""
+      },
+      {
+        "find": "g={BL_OFF_MODE:\"关闭\",BL_WAVE_MODE:\"波浪\",BL_MIX_MODE:\"混合\",BL_BREATH_MODE:\"呼吸\",BL_LIGHT_MODE:\"常亮\",BL_ONE_KEY_MODE:\"单点亮\",BL_RIPPLE_MODE:\"涟漪\",BL_BIG_WINDMILL_MODE:\"大风车\",BL_LENGTHWAYS_WAVE_MODE:\"纵向波浪\",BL_SNAKE_MODE:\"蛇形\",BL_SPRING_MODE:\"弹簧\",BL_WING_MODE:\"翅膀\",BL_FLOWER_MODE:\"繁花\",BL_RAIN_MODE:\"雨滴\",BL_RIPPLE_KEY_MODE:\"按键涟漪\",BL_LASER_MODE:\"激光\",BL_SHRINK_MODE:\"收缩\",BL_DOUBLE_DRAGON_MODE:\"双龙\",BL_CROSS_MODE:\"交叉\",BL_DOUBLE_SPRING_MODE:\"双弹簧\",BL_RIPPLE_OFF_MODE:\"涟漪关闭\"}",
+        "replace": "g={BL_OFF_MODE:\"Выкл.\",BL_WAVE_MODE:\"Волна\",BL_MIX_MODE:\"Смешанный\",BL_BREATH_MODE:\"Дыхание\",BL_LIGHT_MODE:\"Статичный\",BL_ONE_KEY_MODE:\"Нажатие\",BL_RIPPLE_MODE:\"Рябь\",BL_BIG_WINDMILL_MODE:\"Мельница\",BL_LENGTHWAYS_WAVE_MODE:\"Прод. волна\",BL_SNAKE_MODE:\"Змейка\",BL_SPRING_MODE:\"Пружина\",BL_WING_MODE:\"Крылья\",BL_FLOWER_MODE:\"Цветение\",BL_RAIN_MODE:\"Капли\",BL_RIPPLE_KEY_MODE:\"Рябь клавиш\",BL_LASER_MODE:\"Лазер\",BL_SHRINK_MODE:\"Сужение\",BL_DOUBLE_DRAGON_MODE:\"Два дракона\",BL_CROSS_MODE:\"Крест\",BL_DOUBLE_SPRING_MODE:\"Две пружины\",BL_RIPPLE_OFF_MODE:\"Без ряби\"}"
+      },
+      {
+        "find": "if(!i)return`灯效 ${n}`",
+        "replace": "if(!i)return`Эффект ${n}`"
+      },
+      {
+        "find": "const o={0:\"默认\",1:\"常亮\",24:\"圣诞\",35:\"RGB 测试\",36:\"交替\"};return o[n]?o[n]:n>=2&&n<=5?\"呼吸 \"+(n-1):n>=6&&n<=8?`彩虹心情${6===n?\"\":n-5}`:n>=9&&n<=14?`彩虹漩涡${9===n?\"\":n-8}`:n>=15&&n<=20?`蛇形${15===n?\"\":n-14}`:n>=21&&n<=23?`骑士${21===n?\"\":n-20}`:n>=25&&n<=34?`静态渐变${25===n?\"\":n-24}`:n>=37&&n<=42?`闪烁${37===n?\"\":n-36}`:`灯效 ${n}`",
+        "replace": "const o={0:\"По умолчанию\",1:\"Статичный\",24:\"Праздник\",35:\"Тест RGB\",36:\"Чередование\"};return o[n]?o[n]:n>=2&&n<=5?\"Дыхание \"+(n-1):n>=6&&n<=8?`Радуга ${6===n?\"\":n-5}`:n>=9&&n<=14?`Радужный вихрь ${9===n?\"\":n-8}`:n>=15&&n<=20?`Змейка ${15===n?\"\":n-14}`:n>=21&&n<=23?`Рыцарь ${21===n?\"\":n-20}`:n>=25&&n<=34?`Градиент ${25===n?\"\":n-24}`:n>=37&&n<=42?`Мерцание ${37===n?\"\":n-36}`:`Эффект ${n}`"
+      },
+      {
+        "find": "ip({type:\"error\",message:\"切换灯光模式失败\"})",
+        "replace": "ip({type:\"error\",message:\"Не удалось переключить режим подсветки\"})"
+      },
+      {
+        "find": "placeholder:\"选择灯效\"",
+        "replace": "placeholder:\"Выберите эффект\""
+      },
+      {
+        "find": "a.push(\"速度应为 30–300 BPM\")",
+        "replace": "a.push(\"Темп должен быть от 30 до 300 BPM\")"
+      },
+      {
+        "find": "a.push(\"缺少音符时值\")",
+        "replace": "a.push(\"Не указана длительность ноты\")"
+      },
+      {
+        "find": "a.push(\"音符时值应大于 0 且不超过 128 拍\")",
+        "replace": "a.push(\"Длительность ноты: > 0 и ≤ 128 долей\")"
+      },
+      {
+        "find": "wYt={normal:{label:\"普通音 · 白色\",rgb:[255,255,255],offset:0},up:{label:\"升调 · 粉色\",rgb:[239,110,168],offset:12},down:{label:\"降调 · 绿色\",rgb:[114,213,151],offset:-12},middle:{label:\"半音 · 蓝色\",rgb:[108,169,247],offset:1}}",
+        "replace": "wYt={normal:{label:\"Обычная · белый\",rgb:[255,255,255],offset:0},up:{label:\"Выше · розовый\",rgb:[239,110,168],offset:12},down:{label:\"Ниже · зелёный\",rgb:[114,213,151],offset:-12},middle:{label:\"Полутон · синий\",rgb:[108,169,247],offset:1}}"
+      },
+      {
+        "find": "_Yt={mouse:{label:\"红黄蓝\"",
+        "replace": "_Yt={mouse:{label:\"Красно-жёлто-синий\""
+      },
+      {
+        "find": "classic:{label:\"绿蓝粉\"",
+        "replace": "classic:{label:\"Зелёно-сине-розовый\""
+      },
+      {
+        "find": "g=[{value:\"normal\",label:\"普通 · 不按鼠标\"},{value:\"down\",label:\"低八度 · 左键\"},{value:\"up\",label:\"高八度 · 右键\"},{value:\"middle\",label:\"升半音 · 中键\"}]",
+        "replace": "g=[{value:\"normal\",label:\"Обычная · без мыши\"},{value:\"down\",label:\"Октава ниже · ЛКМ\"},{value:\"up\",label:\"Октава выше · ПКМ\"},{value:\"middle\",label:\"Диез · СКМ\"}]"
+      },
+      {
+        "find": "A.value=\"时值请填写 0.125–128 拍\"",
+        "replace": "A.value=\"Длительность: 0.125–128 долей\""
+      },
+      {
+        "find": "A.value=\"速度请填写 30–300 BPM\"",
+        "replace": "A.value=\"Темп: 30–300 BPM\""
+      },
+      {
+        "find": "A.value=`无法识别：${e.errors.join(\"、\")}`",
+        "replace": "A.value=`Не распознано: ${e.errors.join(\", \")}`"
+      },
+      {
+        "find": "r.value.trim()||\"未命名曲谱\"",
+        "replace": "r.value.trim()||\"Без названия\""
+      },
+      {
+        "find": "de(\"span\",null,\"一步一步，把旋律拼出来\"),de(\"p\",null,\"不用会弹琴。点音符听声音，排好顺序，再试听整段。\")",
+        "replace": "de(\"span\",null,\"Соберите мелодию шаг за шагом\"),de(\"p\",null,\"Знать ноты не нужно: нажимайте, слушайте и выстраивайте порядок.\")"
+      },
+      {
+        "find": "a[21]=Y(\"曲名\",-1)",
+        "replace": "a[21]=Y(\"Название\",-1)"
+      },
+      {
+        "find": "placeholder:\"给这段旋律起个名字\"",
+        "replace": "placeholder:\"Дайте мелодии название\""
+      },
+      {
+        "find": "a[22]=Y(\"备注\",-1)",
+        "replace": "a[22]=Y(\"Заметка\",-1)"
+      },
+      {
+        "find": "placeholder:\"来源、作者或练习心得\"",
+        "replace": "placeholder:\"Источник, автор или заметки\""
+      },
+      {
+        "find": "a[23]=Y(\"旋律画布 \",-1)",
+        "replace": "a[23]=Y(\"Холст мелодии \",-1)"
+      },
+      {
+        "find": "N(l.value.length)+\" 个音符 / 休止\"",
+        "replace": "N(l.value.length)+\" нот / пауз\""
+      },
+      {
+        "find": "onClick:L},\"撤销\"",
+        "replace": "onClick:L},\"Отменить\""
+      },
+      {
+        "find": "onClick:P},\"重做\"",
+        "replace": "onClick:P},\"Повторить\""
+      },
+      {
+        "find": "class:\"compose-help\"},\"点击选中并试听 · 拖动调整顺序 · 新音符插在选中项后\"",
+        "replace": "class:\"compose-help\"},\"Клик — выбрать и послушать · перетащите для порядка · новые ноты вставляются следом\""
+      },
+      {
+        "find": "de(\"strong\",null,\"从第一个音开始\",-1),de(\"p\",null,\"点击下方 1–7 添加音符，也可以展开文字谱粘贴已有简谱。\",-1)",
+        "replace": "de(\"strong\",null,\"Начните с первой ноты\",-1),de(\"p\",null,\"Нажмите 1–7 ниже или вставьте текстовую запись мелодии.\",-1)"
+      },
+      {
+        "find": "\"aria-label\":`第 ${t+1} 个，${O(e)}，${e.beats} 拍`",
+        "replace": "\"aria-label\":`№${t+1}, ${O(e)}, ${e.beats} дол.`"
+      },
+      {
+        "find": "N(\"休止\"===e.key?\"休止\":e.key)+\" · \"+N(+e.beats.toFixed(3))+\" 拍\"",
+        "replace": "N(\"休止\"===e.key?\"Пауза\":e.key)+\" · \"+N(+e.beats.toFixed(3))+\" д.\""
+      },
+      {
+        "find": "a[26]=de(\"strong\",null,\"添加音符\",-1)",
+        "replace": "a[26]=de(\"strong\",null,\"Добавить ноту\",-1)"
+      },
+      {
+        "find": "a[25]=Y(\" 点击试听\",-1)",
+        "replace": "a[25]=Y(\" Звук при клике\",-1)"
+      },
+      {
+        "find": "de(\"small\",null,\"休止\",-1)",
+        "replace": "de(\"small\",null,\"Пауза\",-1)"
+      },
+      {
+        "find": "a[28]=Y(\"新增音调\",-1)",
+        "replace": "a[28]=Y(\"Высота\",-1)"
+      },
+      {
+        "find": "a[29]=Y(\"新增时值\",-1)",
+        "replace": "a[29]=Y(\"Длительность\",-1)"
+      },
+      {
+        "find": "N(e)+\" 拍\"",
+        "replace": "N(e)+\" д.\""
+      },
+      {
+        "find": "u.value=-1)},\"添加到末尾\"",
+        "replace": "u.value=-1)},\"В конец\""
+      },
+      {
+        "find": "N(d.value?`第 ${u.value+1} 个音符`:\"音符设置\")",
+        "replace": "N(d.value?`Нота №${u.value+1}`:\"Параметры ноты\")"
+      },
+      {
+        "find": "a[32]=Y(\"音符\",-1)",
+        "replace": "a[32]=Y(\"Нота\",-1)"
+      },
+      {
+        "find": "de(\"option\",{value:\"休止\"},\"休止\",-1)",
+        "replace": "de(\"option\",{value:\"休止\"},\"Пауза\",-1)"
+      },
+      {
+        "find": "a[33]=Y(\"音调\",-1)",
+        "replace": "a[33]=Y(\"Октава\",-1)"
+      },
+      {
+        "find": "a[34]=Y(\"时值（拍）\",-1)",
+        "replace": "a[34]=Y(\"Длительность (доли)\",-1)"
+      },
+      {
+        "find": "a[35]=de(\"p\",null,\"2 拍表示把这个音持续两拍；休止表示不发声。\",-1)",
+        "replace": "a[35]=de(\"p\",null,\"2 доли тянут ноту вдвое дольше; пауза — тишина.\",-1)"
+      },
+      {
+        "find": "onClick:a[13]||(a[13]=e=>U(u.value,u.value-1))},\"← 前移\"",
+        "replace": "onClick:a[13]||(a[13]=e=>U(u.value,u.value-1))},\"← Назад\""
+      },
+      {
+        "find": "onClick:a[14]||(a[14]=e=>U(u.value,u.value+1))},\"后移 →\"",
+        "replace": "onClick:a[14]||(a[14]=e=>U(u.value,u.value+1))},\"Вперёд →\""
+      },
+      {
+        "find": "onClick:z},\"复制音符\"",
+        "replace": "onClick:z},\"Дублировать\""
+      },
+      {
+        "find": "class:\"remove-note\",onClick:H},\"删除音符\"",
+        "replace": "class:\"remove-note\",onClick:H},\"Удалить\""
+      },
+      {
+        "find": "he(\"p\",JYt,\"选中画布上的音符，可以改音高、调时值。手机上也能用前移 / 后移调整顺序。\")",
+        "replace": "he(\"p\",JYt,\"Выберите ноту на холсте, чтобы изменить высоту или длительность.\")"
+      },
+      {
+        "find": "N(k.value>=0?\"■ 停止试听\":\"▶ 试听整段\")",
+        "replace": "N(k.value>=0?\"■ Стоп\":\"▶ Прослушать\")"
+      },
+      {
+        "find": "onClick:a[16]||(a[16]=e=>W(!0))},\"从选中处听\"",
+        "replace": "onClick:a[16]||(a[16]=e=>W(!0))},\"С выбранной\""
+      },
+      {
+        "find": "a[36]=Y(\"速度 \",-1)",
+        "replace": "a[36]=Y(\"Темп \",-1)"
+      },
+      {
+        "find": "N(_.value.toFixed(1))+\" 秒\"",
+        "replace": "N(_.value.toFixed(1))+\" с\""
+      },
+      {
+        "find": "a[38]=de(\"summary\",null,\"文字谱 / 粘贴简谱\",-1)",
+        "replace": "a[38]=de(\"summary\",null,\"Текстовая запись мелодии\",-1)"
+      },
+      {
+        "find": "a[39]=de(\"p\",null,\"支持数字或按键；↑ 高音、↓ 低音、# 半音，- 休止，— 延音。例如：1 1 5:2 - 6↑。\",-1)",
+        "replace": "a[39]=de(\"p\",null,\"Цифры или клавиши; ↑ выше, ↓ ниже, # диез, - пауза, — тянуть. Пример: 1 1 5:2 - 6↑.\",-1)"
+      },
+      {
+        "find": "onClick:G},\"用文字谱替换画布（可撤销）\"",
+        "replace": "onClick:G},\"Заменить холст (можно отменить)\""
+      },
+      {
+        "find": "\"口风琴试听 · \"+N(e.initial.midi?\"MIDI 转为当前跟练旋律编辑\":\"保存后可跟练\")",
+        "replace": "\"Предпросмотр · \"+N(e.initial.midi?\"MIDI переведён в мелодию\":\"доступно после сохранения\")"
+      },
+      {
+        "find": "onClick:a[18]||(a[18]=e=>t.$emit(\"cancel\"))},\"取消\"",
+        "replace": "onClick:a[18]||(a[18]=e=>t.$emit(\"cancel\"))},\"Отмена\""
+      },
+      {
+        "find": "onClick:a[19]||(a[19]=e=>X(!1))},\"应用到演奏\"",
+        "replace": "onClick:a[19]||(a[19]=e=>X(!1))},\"Применить\""
+      },
+      {
+        "find": "onClick:a[20]||(a[20]=e=>X(!0))},\"保存曲谱\"",
+        "replace": "onClick:a[20]||(a[20]=e=>X(!0))},\"Сохранить\""
+      },
+      {
+        "find": "String(e.query.title):\"设备\"",
+        "replace": "String(e.query.title):\"Устройство\""
+      },
+      {
+        "find": "throw new Error(\"MIDI 数据不完整\")",
+        "replace": "throw new Error(\"Данные MIDI неполные\")"
+      },
+      {
+        "find": "throw new Error(\"MIDI 区块长度超出文件范围\")",
+        "replace": "throw new Error(\"Блок MIDI выходит за границы файла\")"
+      },
+      {
+        "find": "throw new Error(\"MIDI 变长整数超过 4 字节\")",
+        "replace": "throw new Error(\"Некорректное число переменной длины в MIDI\")"
+      },
+      {
+        "find": "throw new Error(\"MIDI SMPTE 时间格式无效\")",
+        "replace": "throw new Error(\"Неверный формат времени MIDI SMPTE\")"
+      },
+      {
+        "find": "throw new Error(\"MIDI 每拍精度不能为 0\")",
+        "replace": "throw new Error(\"Точность долей MIDI не может быть 0\")"
+      },
+      {
+        "find": "class:\"timeline\",\"aria-label\":\"曲谱序列\"",
+        "replace": "class:\"timeline\",\"aria-label\":\"Последовательность нот\""
+      },
+      {
+        "find": "v=[{key:\"visual\",label:\"可视化编辑\",icon:\"🎨\"},{key:\"properties\",label:\"属性设置\",icon:\"⚙️\"},{key:\"advanced\",label:\"高级模式\",icon:\"🔧\"}]",
+        "replace": "v=[{key:\"visual\",label:\"Визуально\",icon:\"🎨\"},{key:\"properties\",label:\"Свойства\",icon:\"⚙️\"},{key:\"advanced\",label:\"JSON\",icon:\"🔧\"}]"
+      },
+      {
+        "find": "alert(\"加载keymap失败: \"+e)",
+        "replace": "alert(\"Ошибка загрузки keymap: \"+e)"
+      },
+      {
+        "find": "confirm(\"有未保存的更改，确定要重新加载吗？\")",
+        "replace": "confirm(\"Есть несохранённые изменения. Перезагрузить?\")"
+      },
+      {
+        "find": "confirm(\"确定要重置到原始状态吗？所有修改将丢失！\")",
+        "replace": "confirm(\"Сбросить всё к исходному состоянию? Изменения будут потеряны!\")"
+      },
+      {
+        "find": "alert(\"已重置到原始状态\")",
+        "replace": "alert(\"Сброшено к исходному состоянию\")"
+      },
+      {
+        "find": "alert(\"重置失败，没有找到原始数据\")",
+        "replace": "alert(\"Сброс не удался: исходные данные не найдены\")"
+      },
+      {
+        "find": "alert(\"文件导入成功\")",
+        "replace": "alert(\"Файл импортирован\")"
+      },
+      {
+        "find": "alert(\"文件导入失败: \"+i)",
+        "replace": "alert(\"Ошибка импорта файла: \"+i)"
+      },
+      {
+        "find": "`确定要将所有按键宽度设置为 ${u.value} 吗？`",
+        "replace": "`Установить ширину всех клавиш: ${u.value}?`"
+      },
+      {
+        "find": "alert(\"批量设置完成\")",
+        "replace": "alert(\"Массовая настройка завершена\")"
+      },
+      {
+        "find": "alert(\"已保存并下载修改后的keymap文件\")",
+        "replace": "alert(\"Файл keymap сохранён и скачан\")"
+      },
+      {
+        "find": "alert(\"保存keymap失败: \"+e)",
+        "replace": "alert(\"Ошибка сохранения keymap: \"+e)"
+      },
+      {
+        "find": "alert(\"导出keymap失败: \"+e)",
+        "replace": "alert(\"Ошибка экспорта keymap: \"+e)"
+      },
+      {
+        "find": "confirm(\"确定要删除这个按键吗？\")",
+        "replace": "confirm(\"Удалить эту клавишу?\")"
+      },
+      {
+        "find": "alert(\"每行至少需要保留一个按键\")",
+        "replace": "alert(\"В каждой строке должна остаться хотя бы одна клавиша\")"
+      },
+      {
+        "find": "confirm(\"确定要重置这个按键的所有属性吗？\")",
+        "replace": "confirm(\"Сбросить все свойства этой клавиши?\")"
+      },
+      {
+        "find": "r.value=\"无效的JSON格式: \"+e",
+        "replace": "r.value=\"Некорректный JSON: \"+e"
+      },
+      {
+        "find": "r.value=\"无法格式化，JSON格式错误: \"+e",
+        "replace": "r.value=\"Не удалось отформатировать JSON: \"+e"
+      },
+      {
+        "find": "alert(\"JSON格式正确\")",
+        "replace": "alert(\"JSON корректен\")"
+      },
+      {
+        "find": "r.value=\"JSON格式错误\",alert(\"JSON格式错误\")",
+        "replace": "r.value=\"Ошибка формата JSON\",alert(\"Ошибка формата JSON\")"
+      },
+      {
+        "find": "r.value=\"无法压缩，JSON格式错误: \"+e",
+        "replace": "r.value=\"Не удалось сжать JSON: \"+e"
+      },
+      {
+        "find": "de(\"label\",null,\"📱 选择布局:\",-1)",
+        "replace": "de(\"label\",null,\"📱 Раскладка:\",-1)"
+      },
+      {
+        "find": "title:\"重新加载原始数据\"",
+        "replace": "title:\"Перезагрузить исходные данные\""
+      },
+      {
+        "find": "Y(\" 重新加载 \",-1)",
+        "replace": "Y(\" Перезагрузить \",-1)"
+      },
+      {
+        "find": "title:\"重置所有修改\"",
+        "replace": "title:\"Сбросить все изменения\""
+      },
+      {
+        "find": "Y(\" 重置 \",-1)",
+        "replace": "Y(\" Сбросить \",-1)"
+      },
+      {
+        "find": "title:\"保存修改并下载\"",
+        "replace": "title:\"Сохранить и скачать\""
+      },
+      {
+        "find": "Y(\" 保存修改 \",-1)",
+        "replace": "Y(\" Сохранить \",-1)"
+      },
+      {
+        "find": "title:\"导出JSON文件\"",
+        "replace": "title:\"Экспорт JSON\""
+      },
+      {
+        "find": "Y(\" 导出 \",-1)",
+        "replace": "Y(\" Экспорт \",-1)"
+      },
+      {
+        "find": "title:\"导入JSON文件\"",
+        "replace": "title:\"Импорт JSON\""
+      },
+      {
+        "find": "Y(\" 导入 \",-1)",
+        "replace": "Y(\" Импорт \",-1)"
+      },
+      {
+        "find": "he(\"span\",t3,\"● 有未保存的更改\")",
+        "replace": "he(\"span\",t3,\"● Есть изменения\")"
+      },
+      {
+        "find": "he(\"span\",a3,\"✓ 已保存\")",
+        "replace": "he(\"span\",a3,\"✓ Сохранено\")"
+      },
+      {
+        "find": "de(\"h3\",null,\"📊 布局统计\",-1)",
+        "replace": "de(\"h3\",null,\"📊 Статистика\",-1)"
+      },
+      {
+        "find": "class:\"stat-label\"},\"总按键数\",-1",
+        "replace": "class:\"stat-label\"},\"Клавиш\",-1"
+      },
+      {
+        "find": "class:\"stat-label\"},\"行数\",-1",
+        "replace": "class:\"stat-label\"},\"Строк\",-1"
+      },
+      {
+        "find": "class:\"stat-label\"},\"最大行键数\",-1",
+        "replace": "class:\"stat-label\"},\"Макс. в строке\",-1"
+      },
+      {
+        "find": "class:\"stat-label\"},\"平均行键数\",-1",
+        "replace": "class:\"stat-label\"},\"Средн. в строке\",-1"
+      },
+      {
+        "find": "de(\"h3\",null,\"🎹 实时预览\",-1)",
+        "replace": "de(\"h3\",null,\"🎹 Предпросмотр\",-1)"
+      },
+      {
+        "find": "de(\"h4\",null,\"🛠️ 布局工具\",-1)",
+        "replace": "de(\"h4\",null,\"🛠️ Инструменты\",-1)"
+      },
+      {
+        "find": "Y(\" 添加行 \",-1)",
+        "replace": "Y(\" Добавить строку \",-1)"
+      },
+      {
+        "find": "Y(\" 删除最后一行 \",-1)",
+        "replace": "Y(\" Удалить последнюю строку \",-1)"
+      },
+      {
+        "find": "Y(\" 添加按键 \",-1)",
+        "replace": "Y(\" Добавить клавишу \",-1)"
+      },
+      {
+        "find": "Y(\" 删除按键 \",-1)",
+        "replace": "Y(\" Удалить клавишу \",-1)"
+      },
+      {
+        "find": "de(\"h4\",null,\"💡 快速操作\",-1)",
+        "replace": "de(\"h4\",null,\"💡 Быстрые действия\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"批量设置宽度:\",-1)",
+        "replace": "de(\"label\",null,\"Ширина для всех:\",-1)"
+      },
+      {
+        "find": "class:\"tool-btn-small\"},\"应用\"",
+        "replace": "class:\"tool-btn-small\"},\"Применить\""
+      },
+      {
+        "find": "de(\"h4\",null,\"🎯 按键详情编辑\",-1)",
+        "replace": "de(\"h4\",null,\"🎯 Параметры клавиши\",-1)"
+      },
+      {
+        "find": "\" 第 \"+N(d.value.rowIndex+1)+\" 行，第 \"+N(d.value.keyIndex+1)+\" 个按键 \"",
+        "replace": "\" Строка \"+N(d.value.rowIndex+1)+\", клавиша \"+N(d.value.keyIndex+1)+\" \""
+      },
+      {
+        "find": "de(\"label\",null,\"宽度 (w):\",-1)",
+        "replace": "de(\"label\",null,\"Ширина (w):\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"高度 (h):\",-1)",
+        "replace": "de(\"label\",null,\"Высота (h):\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"左边距 (ml):\",-1)",
+        "replace": "de(\"label\",null,\"Отступ слева (ml):\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"右边距 (mr):\",-1)",
+        "replace": "de(\"label\",null,\"Отступ справа (mr):\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"上边距 (mt):\",-1)",
+        "replace": "de(\"label\",null,\"Отступ сверху (mt):\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"下边距 (mb):\",-1)",
+        "replace": "de(\"label\",null,\"Отступ снизу (mb):\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"按键索引:\",-1)",
+        "replace": "de(\"label\",null,\"Индекс клавиши:\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"按键标签:\",-1)",
+        "replace": "de(\"label\",null,\"Подпись:\",-1)"
+      },
+      {
+        "find": "placeholder:\"按键显示文本\"",
+        "replace": "placeholder:\"Текст на клавише\""
+      },
+      {
+        "find": "Y(\" 复制按键 \",-1)",
+        "replace": "Y(\" Дублировать \",-1)"
+      },
+      {
+        "find": "Y(\" 重置属性 \",-1)",
+        "replace": "Y(\" Сбросить \",-1)"
+      },
+      {
+        "find": "de(\"h4\",null,\"请点击预览中的按键\"),de(\"p\",null,\"点击左侧键盘预览中的任意按键来编辑其属性\")",
+        "replace": "de(\"h4\",null,\"Выберите клавишу\"),de(\"p\",null,\"Нажмите на любую клавишу слева для редактирования её свойств\")"
+      },
+      {
+        "find": "de(\"h4\",null,\"📱 基础信息\",-1)",
+        "replace": "de(\"h4\",null,\"📱 Основное\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"键盘名称：\",",
+        "replace": "de(\"label\",null,\"Название:\","
+      },
+      {
+        "find": "placeholder:\"输入键盘名称\"",
+        "replace": "placeholder:\"Введите название\""
+      },
+      {
+        "find": "de(\"label\",null,\"类型：\",",
+        "replace": "de(\"label\",null,\"Тип:\","
+      },
+      {
+        "find": "de(\"label\",null,\"厂商ID：\",",
+        "replace": "de(\"label\",null,\"VID:\","
+      },
+      {
+        "find": "placeholder:\"如: 0x320f\"",
+        "replace": "placeholder:\"Напр.: 0x320f\""
+      },
+      {
+        "find": "de(\"label\",null,\"产品ID：\",",
+        "replace": "de(\"label\",null,\"PID:\","
+      },
+      {
+        "find": "placeholder:\"如: 0x5088\"",
+        "replace": "placeholder:\"Напр.: 0x5088\""
+      },
+      {
+        "find": "de(\"h4\",null,\"📐 矩阵配置\",-1)",
+        "replace": "de(\"h4\",null,\"📐 Матрица\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"矩阵行数：\",",
+        "replace": "de(\"label\",null,\"Строк матрицы:\","
+      },
+      {
+        "find": "de(\"label\",null,\"矩阵列数：\",",
+        "replace": "de(\"label\",null,\"Столбцов матрицы:\","
+      },
+      {
+        "find": "de(\"label\",null,\"灯光类型：\",",
+        "replace": "de(\"label\",null,\"Тип подсветки:\","
+      },
+      {
+        "find": "placeholder:\"如: evision\"",
+        "replace": "placeholder:\"Напр.: evision\""
+      },
+      {
+        "find": "de(\"h4\",null,\"🎨 布局样式\",-1)",
+        "replace": "de(\"h4\",null,\"🎨 Отступы\",-1)"
+      },
+      {
+        "find": "de(\"label\",null,\"上边距 (pt)：\",",
+        "replace": "de(\"label\",null,\"Сверху (pt):\","
+      },
+      {
+        "find": "de(\"label\",null,\"左边距 (pl)：\",",
+        "replace": "de(\"label\",null,\"Слева (pl):\","
+      },
+      {
+        "find": "de(\"label\",null,\"右边距 (pr)：\",",
+        "replace": "de(\"label\",null,\"Справа (pr):\","
+      },
+      {
+        "find": "de(\"label\",null,\"下边距 (pb)：\",",
+        "replace": "de(\"label\",null,\"Снизу (pb):\","
+      },
+      {
+        "find": "de(\"label\",null,\"高度偏移 (h0)：\",",
+        "replace": "de(\"label\",null,\"Смещение (h0):\","
+      },
+      {
+        "find": "Y(\" 格式化JSON \",-1)",
+        "replace": "Y(\" Форматировать \",-1)"
+      },
+      {
+        "find": "Y(\" 验证JSON \",-1)",
+        "replace": "Y(\" Проверить JSON \",-1)"
+      },
+      {
+        "find": "Y(\" 压缩JSON \",-1)",
+        "replace": "Y(\" Сжать JSON \",-1)"
+      },
+      {
+        "find": "placeholder:\"在此编辑JSON数据...\"",
+        "replace": "placeholder:\"Редактируйте JSON здесь…\""
+      },
+      {
+        "find": "de(\"p\",null,\"请选择一个键盘布局文件\",-1)",
+        "replace": "de(\"p\",null,\"Выберите файл раскладки клавиатуры\",-1)"
+      },
+      {
+        "find": "iT({type:\"warning\",title:\"取消编辑\",message:\"取消编辑将丢失所有未保存的修改，是否继续？\",confirmButtonText:\"确定\",cancelButtonText:\"取消\",showCancelButton:!0})",
+        "replace": "iT({type:\"warning\",title:\"Отменить правки\",message:\"Несохранённые изменения будут потеряны. Продолжить?\",confirmButtonText:\"Да\",cancelButtonText:\"Отмена\",showCancelButton:!0})"
+      },
+      {
+        "find": "iT({type:\"warning\",title:\"关闭对话框\",message:\"当前正在编辑快捷指令，关闭将丢失所有未保存的修改，是否继续？\",confirmButtonText:\"确定\",cancelButtonText:\"取消\",showCancelButton:!0})",
+        "replace": "iT({type:\"warning\",title:\"Закрыть окно\",message:\"Вы редактируете макрос — несохранённые изменения будут потеряны. Закрыть?\",confirmButtonText:\"Закрыть\",cancelButtonText:\"Отмена\",showCancelButton:!0})"
+      },
+      {
+        "find": "||`宏操作数量不能超过${c.value}个`",
+        "replace": "||`Максимум действий в макросе: ${c.value}`"
+      },
+      {
+        "find": "_gamepadKeyName:\"延迟\"",
+        "replace": "_gamepadKeyName:\"Задержка\""
+      },
+      {
+        "find": "iT({type:\"warning\",title:\"应用宏\",message:\"应用将会覆盖当前编辑中的宏配置，是否继续？\",confirmButtonText:\"确定\",cancelButtonText:\"取消\",showCancelButton:!0})",
+        "replace": "iT({type:\"warning\",title:\"Применить макрос\",message:\"Текущий макрос будет перезаписан. Продолжить?\",confirmButtonText:\"Применить\",cancelButtonText:\"Отмена\",showCancelButton:!0})"
+      },
+      {
+        "find": "||`宏操作数量已达到上限${c.value}个`",
+        "replace": "||`Достигнут лимит действий: ${c.value}`"
+      },
+      {
+        "find": "return t?a(t.label):\"未知类型\"",
+        "replace": "return t?a(t.label):\"Неизвестный тип\""
+      },
+      {
+        "find": "a(\"macro.scrollTop\"):\"未知按键\"",
+        "replace": "a(\"macro.scrollTop\"):\"Неизвестная кнопка\""
+      },
+      {
+        "find": "return 0===e.keyStatus?\"按下\":1===e.keyStatus?\"松开\":2===e.keyStatus?\"上滚\":3===e.keyStatus?\"下滚\":\"未知动作\"",
+        "replace": "return 0===e.keyStatus?\"Нажатие\":1===e.keyStatus?\"Отпускание\":2===e.keyStatus?\"Колесо вверх\":3===e.keyStatus?\"Колесо вниз\":\"Неизвестно\""
+      },
+      {
+        "find": "n[12]=[Y(\" 编辑 \",-1)",
+        "replace": "n[12]=[Y(\" Изменить \",-1)"
+      },
+      {
+        "find": "n[13]=[Y(\" 取消编辑 \",-1)",
+        "replace": "n[13]=[Y(\" Отменить \",-1)"
+      },
+      {
+        "find": "text:b.value?\"保存中...\":m(kn).save",
+        "replace": "text:b.value?\"Сохранение…\":m(kn).save"
+      },
+      {
+        "find": "mb-2\"},\"此宏文件为空\",-1",
+        "replace": "mb-2\"},\"Макрос пуст\",-1"
+      },
+      {
+        "find": "text-[12px]\"},'点击下方\"插入手柄按键\"按钮开始录制宏'",
+        "replace": "text-[12px]\"},'Нажмите «Добавить кнопку геймпада» ниже'"
+      },
+      {
+        "find": "text-[12px]\"},' 点击下方\"开始录制\"按钮或插入操作按钮开始编辑快捷指令 '",
+        "replace": "text-[12px]\"},' Нажмите «Начать запись» или вставьте действие '"
+      },
+      {
+        "find": "n[22]=[Y(\" 插入手柄按键 \",-1)",
+        "replace": "n[22]=[Y(\" Добавить кнопку геймпада \",-1)"
+      },
+      {
+        "find": "class:\"font-medium\"},\"启动方式:\",-1",
+        "replace": "class:\"font-medium\"},\"Режим запуска:\",-1"
+      },
+      {
+        "find": "N(ee.value.frequency)+\" 次\"",
+        "replace": "N(ee.value.frequency)+\" раз\""
+      },
+      {
+        "find": "class:\"delay-text\"},\"延迟\",-1",
+        "replace": "class:\"delay-text\"},\"Задержка\",-1"
+      },
+      {
+        "find": "onClick:Fe},\" 点击前往宏设置页面编辑 \"",
+        "replace": "onClick:Fe},\" Открыть редактор макросов \""
+      },
+      {
+        "find": "title:\"选择TGL按键\"",
+        "replace": "title:\"Выбор клавиши TGL\""
+      },
+      {
+        "find": "`保存 DKS 失败: ${String(o)}`",
+        "replace": "`Ошибка сохранения DKS: ${String(o)}`"
+      },
+      {
+        "find": "throw new Error(\"无法获取按键ID，请确保正确选择了按键\")",
+        "replace": "throw new Error(\"Не удалось получить ID клавиши — выберите клавишу заново\")"
+      },
+      {
+        "find": "throw new Error(\"请设置 click 和 hold 按键\")",
+        "replace": "throw new Error(\"Задайте действия для нажатия и удержания\")"
+      },
+      {
+        "find": "`保存 MT 失败: ${h.msg||\"未知错误\"}`",
+        "replace": "`Ошибка сохранения MT: ${h.msg||\"неизвестная ошибка\"}`"
+      },
+      {
+        "find": "`保存 MT 失败: ${String(o)}`",
+        "replace": "`Ошибка сохранения MT: ${String(o)}`"
+      },
+      {
+        "find": "`保存 RS 失败: ${String(a)}`",
+        "replace": "`Ошибка сохранения RS: ${String(a)}`"
+      },
+      {
+        "find": "message:\"请先设置两个按键\"",
+        "replace": "message:\"Сначала выберите две клавиши\""
+      },
+      {
+        "find": "message:\"按键不能全部清除\"",
+        "replace": "message:\"Нельзя очистить обе клавиши\""
+      },
+      {
+        "find": "message:\"无法获取按键ID，请确保正确选择了两个按键\"",
+        "replace": "message:\"Не удалось получить ID клавиш — выберите обе клавиши заново\""
+      },
+      {
+        "find": "message:\"请选择两个不同的按键\"",
+        "replace": "message:\"Выберите две разные клавиши\""
+      },
+      {
+        "find": "`保存SOCD失败: ${p.msg||\"未知错误\"}`",
+        "replace": "`Ошибка сохранения SOCD: ${p.msg||\"неизвестная ошибка\"}`"
+      },
+      {
+        "find": "`保存SOCD失败: ${Z instanceof Error?Z.message:String(Z)}`",
+        "replace": "`Ошибка сохранения SOCD: ${Z instanceof Error?Z.message:String(Z)}`"
+      },
+      {
+        "find": "`保存 TGL 失败: ${d.msg||\"未知错误\"}`",
+        "replace": "`Ошибка сохранения TGL: ${d.msg||\"неизвестная ошибка\"}`"
+      },
+      {
+        "find": "`保存 TGL 失败: ${String(h)}`",
+        "replace": "`Ошибка сохранения TGL: ${String(h)}`"
+      },
+      {
+        "find": "confirmButtonText:\"确定\",cancelButtonText:\"取消\",showCancelButton:!1",
+        "replace": "confirmButtonText:\"ОК\",cancelButtonText:\"Отмена\",showCancelButton:!1"
+      },
+      {
+        "find": "throw new Error(\"浏览器未提供 Web Crypto，请使用现代浏览器打开页面\")",
+        "replace": "throw new Error(\"Web Crypto не поддерживается — откройте в современном браузере\")"
+      },
+      {
+        "find": "throw new Error(\"未知操作\")",
+        "replace": "throw new Error(\"Неизвестная операция\")"
+      },
+      {
+        "find": "throw new Error(\"服务端公钥响应无效\")",
+        "replace": "throw new Error(\"Неверный открытый ключ сервера\")"
+      },
+      {
+        "find": "throw new Error(\"服务端公钥长度不符合要求\")",
+        "replace": "throw new Error(\"Длина ключа сервера не соответствует требованиям\")"
+      },
+      {
+        "find": "throw new Error(\"服务端未返回加密响应\")",
+        "replace": "throw new Error(\"Сервер не вернул зашифрованный ответ\")"
+      },
+      {
+        "find": "throw new Error(\"响应信封格式无效\")",
+        "replace": "throw new Error(\"Неверный формат ответа сервера\")"
+      },
+      {
+        "find": "throw new Error(\"响应与当前请求不匹配\")",
+        "replace": "throw new Error(\"Ответ не соответствует текущему запросу\")"
+      },
+      {
+        "find": "throw new Error(\"响应参数无效\")",
+        "replace": "throw new Error(\"Неверные параметры ответа\")"
+      },
+      {
+        "find": "throw new Error(\"无效编码\")",
+        "replace": "throw new Error(\"Неверная кодировка\")"
+      },
+      {
+        "find": "||\"请求异常\"",
+        "replace": "||\"Ошибка запроса\""
+      },
+      {
+        "find": "throw new Error(\"设备码格式不正确\")",
+        "replace": "throw new Error(\"Неверный формат кода устройства\")"
+      },
+      {
+        "find": "throw new Error(\"激活服务限流，请稍后重试\")",
+        "replace": "throw new Error(\"Слишком много попыток активации — попробуйте позже\")"
+      },
+      {
+        "find": "throw new Error(\"查询结果无效\")",
+        "replace": "throw new Error(\"Некорректный результат проверки\")"
+      },
+      {
+        "find": "throw new Error(\"未取得有效激活凭证\")",
+        "replace": "throw new Error(\"Не получен действующий токен активации\")"
+      },
+      {
+        "find": "throw new Error(\"设备激活失败\")",
+        "replace": "throw new Error(\"Не удалось активировать устройство\")"
+      }
+    ]
+  },
+  {
+    "file": "static/bykb-keyboard-controller-Dezz8XvA.js",
+    "replacements": [
+      {
+        "find": "ee={title:\"律动颜色模式\"",
+        "replace": "ee={title:\"Цветовой режим ритма\""
+      },
+      {
+        "find": "{label:\"纯黑色\",value:0}",
+        "replace": "{label:\"Чёрный\",value:0}"
+      },
+      {
+        "find": "{label:\"绿黄红\",value:1}",
+        "replace": "{label:\"Зелёный / жёлтый / красный\",value:1}"
+      },
+      {
+        "find": "{label:\"彩虹\",value:2}",
+        "replace": "{label:\"Радуга\",value:2}"
+      },
+      {
+        "find": "{label:\"彩虹反转\",value:3}",
+        "replace": "{label:\"Радуга (реверс)\",value:3}"
+      },
+      {
+        "find": "{label:\"色谱\",value:4}",
+        "replace": "{label:\"Спектр\",value:4}"
+      },
+      {
+        "find": "{label:\"频谱循环 (推荐)\",value:5}",
+        "replace": "{label:\"Спектр по кругу (рек.)\",value:5}"
+      },
+      {
+        "find": "{label:\"白色\",value:6}",
+        "replace": "{label:\"Белый\",value:6}"
+      },
+      {
+        "find": "{label:\"红色\",value:7}",
+        "replace": "{label:\"Красный\",value:7}"
+      },
+      {
+        "find": "{label:\"橙色\",value:8}",
+        "replace": "{label:\"Оранжевый\",value:8}"
+      },
+      {
+        "find": "{label:\"黄色\",value:9}",
+        "replace": "{label:\"Жёлтый\",value:9}"
+      },
+      {
+        "find": "{label:\"绿色\",value:10}",
+        "replace": "{label:\"Зелёный\",value:10}"
+      },
+      {
+        "find": "{label:\"蓝色\",value:11}",
+        "replace": "{label:\"Синий\",value:11}"
+      },
+      {
+        "find": "{label:\"青色\",value:12}",
+        "replace": "{label:\"Голубой\",value:12}"
+      },
+      {
+        "find": "{label:\"紫色\",value:13}",
+        "replace": "{label:\"Фиолетовый\",value:13}"
+      },
+      {
+        "find": "{label:\"绿白红\",value:14}",
+        "replace": "{label:\"Зелёный / белый / красный\",value:14}"
+      },
+      {
+        "find": "{label:\"蓝青白\",value:15}",
+        "replace": "{label:\"Синий / голубой / белый\",value:15}"
+      },
+      {
+        "find": "{label:\"红白蓝\",value:16}",
+        "replace": "{label:\"Красный / белый / синий\",value:16}"
+      },
+      {
+        "find": "{label:\"彩虹波浪\",value:17}",
+        "replace": "{label:\"Радужная волна\",value:17}"
+      },
+      {
+        "find": "{label:\"彩虹 HSV 模式\",value:18}",
+        "replace": "{label:\"Радуга HSV\",value:18}"
+      },
+      {
+        "find": "{label:\"色轮 2\",value:19}",
+        "replace": "{label:\"Цветовой круг 2\",value:19}"
+      },
+      {
+        "find": "{label:\"正弦波循环\",value:20}",
+        "replace": "{label:\"Синусоида\",value:20}"
+      },
+      {
+        "find": "title:\"阶梯\"",
+        "replace": "title:\"Ступени\""
+      },
+      {
+        "find": "title:\"百花\"",
+        "replace": "title:\"Цветение\""
+      },
+      {
+        "find": "title:\"波浪\"",
+        "replace": "title:\"Волна\""
+      },
+      {
+        "find": "title:\"上下波浪\"",
+        "replace": "title:\"Верт. волна\""
+      },
+      {
+        "find": "title:\"喷泉\"",
+        "replace": "title:\"Фонтан\""
+      },
+      {
+        "find": "title:\"银河\"",
+        "replace": "title:\"Галактика\""
+      },
+      {
+        "find": "title:\"旋转\"",
+        "replace": "title:\"Вращение\""
+      },
+      {
+        "find": "title:\"潮汐\"",
+        "replace": "title:\"Прилив\""
+      },
+      {
+        "find": "title:\"海浪\"",
+        "replace": "title:\"Морская волна\""
+      },
+      {
+        "find": "title:\"涟漪\"",
+        "replace": "title:\"Рябь\""
+      },
+      {
+        "find": "title:\"常亮涟漪\"",
+        "replace": "title:\"Рябь + свет\""
+      },
+      {
+        "find": "title:\"单点\"",
+        "replace": "title:\"Нажатие\""
+      },
+      {
+        "find": "title:\"宫格\"",
+        "replace": "title:\"Сетка\""
+      },
+      {
+        "find": "title:\"钢琴\"",
+        "replace": "title:\"Пианино\""
+      },
+      {
+        "find": "title:\"流光\"",
+        "replace": "title:\"Поток света\""
+      },
+      {
+        "find": "title:\"落雨\"",
+        "replace": "title:\"Дождь\""
+      },
+      {
+        "find": "title:\"星光\"",
+        "replace": "title:\"Звёзды\""
+      },
+      {
+        "find": "title:\"烟花\"",
+        "replace": "title:\"Фейерверк\""
+      },
+      {
+        "find": "title:\"波动\"",
+        "replace": "title:\"Импульс\""
+      },
+      {
+        "find": "title:\"左往右冲浪\"",
+        "replace": "title:\"Сёрфинг вправо\""
+      },
+      {
+        "find": "title:\"呼吸\"",
+        "replace": "title:\"Дыхание\""
+      },
+      {
+        "find": "title:\"蛇形跑灯\"",
+        "replace": "title:\"Змейка\""
+      },
+      {
+        "find": "title:\"磁力辐射\"",
+        "replace": "title:\"Магнитная волна\""
+      },
+      {
+        "find": "title:\"旋转跑灯\"",
+        "replace": "title:\"Вращающийся бег\""
+      },
+      {
+        "find": "title:\"往中冲浪\"",
+        "replace": "title:\"Сёрфинг к центру\""
+      },
+      {
+        "find": "title:\"七彩喷泉\"",
+        "replace": "title:\"Радужный фонтан\""
+      },
+      {
+        "find": "title:\"激光\"",
+        "replace": "title:\"Лазер\""
+      },
+      {
+        "find": "title:\"自定义\"",
+        "replace": "title:\"Свой\""
+      },
+      {
+        "find": "title:\"充电模式\"",
+        "replace": "title:\"Зарядка\""
+      },
+      {
+        "find": "title:\"跑马模式\"",
+        "replace": "title:\"Бегущая строка\""
+      },
+      {
+        "find": "{label:\"极地\",value:\"jidi\"",
+        "replace": "{label:\"Полярный\",value:\"jidi\""
+      },
+      {
+        "find": "{label:\"黑莓侧刻\",value:\"heimei-ceke\"",
+        "replace": "{label:\"Ежевика (боковые)\",value:\"heimei-ceke\""
+      },
+      {
+        "find": "{label:\"微光侧刻\",value:\"weiguang-ceke\"",
+        "replace": "{label:\"Сияние (боковые)\",value:\"weiguang-ceke\""
+      },
+      {
+        "find": "{label:\"闪银\",value:\"shanyin\"",
+        "replace": "{label:\"Серебро\",value:\"shanyin\""
+      },
+      {
+        "find": "throw new Error(\"[BYKB] reconnect 后 SDK 初始化失败\")",
+        "replace": "throw new Error(\"[BYKB] Ошибка инициализации SDK после переподключения\")"
+      }
+    ]
+  },
+  {
+    "file": "static/keyboard-info.util-B3hkRtd4.js",
+    "replacements": [
+      {
+        "find": "117440523:{label:\"关闭背光\"}",
+        "replace": "117440523:{label:\"Выкл. подсветку\"}"
+      },
+      {
+        "find": "134217728:{label:\"背光开关\"}",
+        "replace": "134217728:{label:\"Подсветка вкл./выкл.\"}"
+      },
+      {
+        "find": "134217729:{label:\"侧灯模式循环\"}",
+        "replace": "134217729:{label:\"Боковая подсветка\"}"
+      },
+      {
+        "find": "134217731:{label:\"灯效模式切换\"}",
+        "replace": "134217731:{label:\"Режим подсветки\"}"
+      },
+      {
+        "find": "134217732:{label:\"灯效模式向前\"}",
+        "replace": "134217732:{label:\"След. режим\"}"
+      },
+      {
+        "find": "134217733:{label:\"灯效模式向后\"}",
+        "replace": "134217733:{label:\"Пред. режим\"}"
+      },
+      {
+        "find": "134217734:{label:\"循环切换背光亮度\"}",
+        "replace": "134217734:{label:\"Яркость по кругу\"}"
+      },
+      {
+        "find": "134414592:{label:\"灯效亮度+\"}",
+        "replace": "134414592:{label:\"Яркость +\"}"
+      },
+      {
+        "find": "134414848:{label:\"灯效亮度-\"}",
+        "replace": "134414848:{label:\"Яркость −\"}"
+      },
+      {
+        "find": "134415104:{label:\"最大灯效亮度\"}",
+        "replace": "134415104:{label:\"Макс. яркость\"}"
+      },
+      {
+        "find": "134480384:{label:\"灯效速度-\"}",
+        "replace": "134480384:{label:\"Скорость −\"}"
+      },
+      {
+        "find": "134480128:{label:\"灯效速度+\"}",
+        "replace": "134480128:{label:\"Скорость +\"}"
+      },
+      {
+        "find": "134545408:{label:\"灯效方向切换\"}",
+        "replace": "134545408:{label:\"Направление\"}"
+      },
+      {
+        "find": "134348800:{label:\"灯效颜色切换\"}",
+        "replace": "134348800:{label:\"Цвет подсветки\"}"
+      },
+      {
+        "find": "134611200:{label:\"灯效色调-\"}",
+        "replace": "134611200:{label:\"Оттенок −\"}"
+      },
+      {
+        "find": "134611456:{label:\"灯效色调+\"}",
+        "replace": "134611456:{label:\"Оттенок +\"}"
+      },
+      {
+        "find": "134676736:{label:\"灯效饱和度-\"}",
+        "replace": "134676736:{label:\"Насыщенность −\"}"
+      },
+      {
+        "find": "134676992:{label:\"灯效饱和度+\"}",
+        "replace": "134676992:{label:\"Насыщенность +\"}"
+      },
+      {
+        "find": "134742272:{label:\"灯效明度-\"}",
+        "replace": "134742272:{label:\"Светлота −\"}"
+      },
+      {
+        "find": "134742528:{label:\"灯效明度+\"}",
+        "replace": "134742528:{label:\"Светлота +\"}"
+      },
+      {
+        "find": "134217730:{label:\"侧灯模式切换\"}",
+        "replace": "134217730:{label:\"Режим бок. подсветки\"}"
+      },
+      {
+        "find": "134348802:{label:\"侧灯颜色切换\"}",
+        "replace": "134348802:{label:\"Цвет бок. подсветки\"}"
+      },
+      {
+        "find": "134349314:{label:\"Logo灯颜色-\"}",
+        "replace": "134349314:{label:\"Цвет лого −\"}"
+      },
+      {
+        "find": "134349058:{label:\"Logo灯颜色+\"}",
+        "replace": "134349058:{label:\"Цвет лого +\"}"
+      },
+      {
+        "find": "117440521:{label:\"从更低层寻找按键\"}",
+        "replace": "117440521:{label:\"Прозрачная (с нижн. слоя)\"}"
+      },
+      {
+        "find": "117440517:{label:\"蓝牙1\"}",
+        "replace": "117440517:{label:\"Bluetooth 1\"}"
+      },
+      {
+        "find": "117440518:{label:\"蓝牙2\"}",
+        "replace": "117440518:{label:\"Bluetooth 2\"}"
+      },
+      {
+        "find": "117440519:{label:\"蓝牙3\"}",
+        "replace": "117440519:{label:\"Bluetooth 3\"}"
+      },
+      {
+        "find": "117440513:{label:\"锁win键\"}",
+        "replace": "117440513:{label:\"Блокировка Win\"}"
+      },
+      {
+        "find": "117440516:{label:\"恢复出厂设置\"}",
+        "replace": "117440516:{label:\"Сброс настроек\"}"
+      },
+      {
+        "find": "17170432:{label:\"鼠标上移\"}",
+        "replace": "17170432:{label:\"Курсор вверх\"}"
+      },
+      {
+        "find": "17235968:{label:\"鼠标下移\"}",
+        "replace": "17235968:{label:\"Курсор вниз\"}"
+      },
+      {
+        "find": "17301504:{label:\"鼠标左移\"}",
+        "replace": "17301504:{label:\"Курсор влево\"}"
+      },
+      {
+        "find": "17367040:{label:\"鼠标右移\"}",
+        "replace": "17367040:{label:\"Курсор вправо\"}"
+      },
+      {
+        "find": "16843008:{label:\"鼠标左键\"}",
+        "replace": "16843008:{label:\"ЛКМ\"}"
+      },
+      {
+        "find": "16908544:{label:\"鼠标右键\"}",
+        "replace": "16908544:{label:\"ПКМ\"}"
+      },
+      {
+        "find": "16974080:{label:\"鼠标中键\"}",
+        "replace": "16974080:{label:\"СКМ\"}"
+      },
+      {
+        "find": "17039616:{label:\"鼠标后退\"}",
+        "replace": "17039616:{label:\"Назад (мышь)\"}"
+      },
+      {
+        "find": "17105152:{label:\"鼠标前进\"}",
+        "replace": "17105152:{label:\"Вперёд (мышь)\"}"
+      },
+      {
+        "find": "17432576:{label:\"滚轮上\"}",
+        "replace": "17432576:{label:\"Колесо вверх\"}"
+      },
+      {
+        "find": "17498112:{label:\"滚轮下\"}",
+        "replace": "17498112:{label:\"Колесо вниз\"}"
+      },
+      {
+        "find": "17563648:{label:\"滚轮左\"}",
+        "replace": "17563648:{label:\"Колесо влево\"}"
+      },
+      {
+        "find": "17629184:{label:\"滚轮右\"}",
+        "replace": "17629184:{label:\"Колесо вправо\"}"
+      },
+      {
+        "find": "117440525:{label:\"查看电池电量\"}",
+        "replace": "117440525:{label:\"Показать заряд\"}"
+      },
+      {
+        "find": "134812416:{label:\"自定义灯效1\"}",
+        "replace": "134812416:{label:\"Свой эффект 1\"}"
+      },
+      {
+        "find": "134812672:{label:\"自定义灯效2\"}",
+        "replace": "134812672:{label:\"Свой эффект 2\"}"
+      },
+      {
+        "find": "134812928:{label:\"自定义灯效3\"}",
+        "replace": "134812928:{label:\"Свой эффект 3\"}"
+      }
+    ]
+  },
+  {
+    "file": "static/via-Dhxix3KY.js",
+    "replacements": [
+      {
+        "find": "label:\"播放/暂停\"",
+        "replace": "label:\"Пуск / пауза\""
+      },
+      {
+        "find": "label:\"停止播放\"",
+        "replace": "label:\"Стоп\""
+      },
+      {
+        "find": "label:\"上一曲\"",
+        "replace": "label:\"Пред. трек\""
+      },
+      {
+        "find": "label:\"下一曲\"",
+        "replace": "label:\"След. трек\""
+      },
+      {
+        "find": "label:\"快进\"",
+        "replace": "label:\"Вперёд\""
+      },
+      {
+        "find": "label:\"倒退\"",
+        "replace": "label:\"Назад\""
+      },
+      {
+        "find": "label:\"音量-\"",
+        "replace": "label:\"Громкость −\""
+      },
+      {
+        "find": "label:\"音量+\"",
+        "replace": "label:\"Громкость +\""
+      },
+      {
+        "find": "label:\"静音\"",
+        "replace": "label:\"Без звука\""
+      },
+      {
+        "find": "label:\"播放器\"",
+        "replace": "label:\"Плеер\""
+      },
+      {
+        "find": "label:\"弹出\"",
+        "replace": "label:\"Извлечь\""
+      },
+      {
+        "find": "label:\"计算器\"",
+        "replace": "label:\"Калькулятор\""
+      },
+      {
+        "find": "label:\"邮件\"",
+        "replace": "label:\"Почта\""
+      },
+      {
+        "find": "label:\"我的电脑\"",
+        "replace": "label:\"Мой компьютер\""
+      },
+      {
+        "find": "label:\"网页搜索\"",
+        "replace": "label:\"Поиск\""
+      },
+      {
+        "find": "label:\"WWW主页\"",
+        "replace": "label:\"Домашняя стр.\""
+      },
+      {
+        "find": "label:\"网页返回\"",
+        "replace": "label:\"Браузер: назад\""
+      },
+      {
+        "find": "label:\"网页前进\"",
+        "replace": "label:\"Браузер: вперёд\""
+      },
+      {
+        "find": "label:\"网页停止\"",
+        "replace": "label:\"Браузер: стоп\""
+      },
+      {
+        "find": "label:\"网页刷新\"",
+        "replace": "label:\"Обновить\""
+      },
+      {
+        "find": "label:\"网页收藏\"",
+        "replace": "label:\"Избранное\""
+      },
+      {
+        "find": "label:\"亮度+\"",
+        "replace": "label:\"Яркость +\""
+      },
+      {
+        "find": "label:\"亮度-\"",
+        "replace": "label:\"Яркость −\""
+      },
+      {
+        "find": "label:\"电源\"",
+        "replace": "label:\"Питание\""
+      },
+      {
+        "find": "label:\"锁屏\",prompt:\"锁屏\"",
+        "replace": "label:\"Блок. экрана\",prompt:\"Блокировка экрана\""
+      },
+      {
+        "find": "label:\"MO 临时层\"",
+        "replace": "label:\"MO (временный слой)\""
+      },
+      {
+        "find": "label:\"TG 切换层\"",
+        "replace": "label:\"TG (перекл. слоя)\""
+      },
+      {
+        "find": "label:\"TO 跳转层\"",
+        "replace": "label:\"TO (переход к слою)\""
+      },
+      {
+        "find": "label:\"DF 默认层\"",
+        "replace": "label:\"DF (слой по умолч.)\""
+      },
+      {
+        "find": "label:\"OSL 单键层\"",
+        "replace": "label:\"OSL (на одно нажатие)\""
+      },
+      {
+        "find": "label:\"TT 双用层\"",
+        "replace": "label:\"TT (двойной слой)\""
+      },
+      {
+        "find": "label:\"YOGO 功能键\"",
+        "replace": "label:\"Клавиши YOGO\""
+      },
+      {
+        "find": "label:\"Mac 功能\"",
+        "replace": "label:\"Функции macOS\""
+      },
+      {
+        "find": "2055===e?\"显示桌面\":166===e?\"休眠\":2063===e?\"锁屏\"",
+        "replace": "2055===e?\"Рабочий стол\":166===e?\"Сон\":2063===e?\"Блок. экрана\""
+      },
+      {
+        "find": "throw new Error(`无效缓冲区大小: ${r}`)",
+        "replace": "throw new Error(`Неверный размер буфера: ${r}`)"
+      }
+    ]
+  },
+  {
+    "file": "static/keyboard.code-map-B2gNuznn.js",
+    "replacements": [
+      {
+        "find": "key_name:\"亮度+\"",
+        "replace": "key_name:\"Яркость +\""
+      },
+      {
+        "find": "key_name:\"亮度-\"",
+        "replace": "key_name:\"Яркость −\""
+      },
+      {
+        "find": "key_name:\"播放器\"",
+        "replace": "key_name:\"Плеер\""
+      },
+      {
+        "find": "key_name:\"停止播放\"",
+        "replace": "key_name:\"Стоп\""
+      },
+      {
+        "find": "key_name:\"播放/暂停\"",
+        "replace": "key_name:\"Пуск / пауза\""
+      },
+      {
+        "find": "key_name:\"上一首\"",
+        "replace": "key_name:\"Пред. трек\""
+      },
+      {
+        "find": "key_name:\"下一首\"",
+        "replace": "key_name:\"След. трек\""
+      },
+      {
+        "find": "key_name:\"静音\"",
+        "replace": "key_name:\"Без звука\""
+      },
+      {
+        "find": "key_name:\"音量-\"",
+        "replace": "key_name:\"Громкость −\""
+      },
+      {
+        "find": "key_name:\"音量+\"",
+        "replace": "key_name:\"Громкость +\""
+      },
+      {
+        "find": "key_name:\"邮件\"",
+        "replace": "key_name:\"Почта\""
+      },
+      {
+        "find": "key_name:\"主页\"",
+        "replace": "key_name:\"Главная\""
+      },
+      {
+        "find": "key_name:\"搜索\"",
+        "replace": "key_name:\"Поиск\""
+      },
+      {
+        "find": "key_name:\"刷新\"",
+        "replace": "key_name:\"Обновить\""
+      },
+      {
+        "find": "key_name:\"收藏夹\"",
+        "replace": "key_name:\"Избранное\""
+      },
+      {
+        "find": "key_name:\"网页停止\"",
+        "replace": "key_name:\"Стоп\""
+      },
+      {
+        "find": "key_name:\"网页前进\"",
+        "replace": "key_name:\"Вперёд\""
+      },
+      {
+        "find": "key_name:\"网页后退\"",
+        "replace": "key_name:\"Назад\""
+      },
+      {
+        "find": "key_name:\"计算器\"",
+        "replace": "key_name:\"Калькулятор\""
+      },
+      {
+        "find": "key_name:\"我的电脑\"",
+        "replace": "key_name:\"Мой компьютер\""
+      },
+      {
+        "find": "key_name:\"左键\"",
+        "replace": "key_name:\"ЛКМ\""
+      },
+      {
+        "find": "key_name:\"右键\"",
+        "replace": "key_name:\"ПКМ\""
+      },
+      {
+        "find": "key_name:\"中键\"",
+        "replace": "key_name:\"СКМ\""
+      },
+      {
+        "find": "key_name:\"后退\"",
+        "replace": "key_name:\"Назад\""
+      },
+      {
+        "find": "key_name:\"前进\"",
+        "replace": "key_name:\"Вперёд\""
+      },
+      {
+        "find": "key_name:\"DPI循环\"",
+        "replace": "key_name:\"Цикл DPI\""
+      }
+    ]
+  },
+  {
+    "file": "static/profile-utils-Dj29ZzpG.js",
+    "replacements": [
+      {
+        "find": "title:\"全灭\"",
+        "replace": "title:\"Выкл.\""
+      },
+      {
+        "find": "label:\"MAC 聚焦搜索\"",
+        "replace": "label:\"Spotlight (macOS)\""
+      },
+      {
+        "find": "label:\"MAC 截图\"",
+        "replace": "label:\"Снимок экрана (macOS)\""
+      },
+      {
+        "find": "throw new Error(\"配置数据格式无效\")",
+        "replace": "throw new Error(\"Неверный формат данных профиля\")"
+      },
+      {
+        "find": "`未找到 ProfileID ${t} 对应的配置`",
+        "replace": "`Профиль с ID ${t} не найден`"
+      },
+      {
+        "find": "`未找到 ProfileID ${i} 对应的配置，无法更新`",
+        "replace": "`Профиль с ID ${i} не найден — обновление невозможно`"
+      }
+    ]
+  },
+  {
+    "file": "static/gif-import-D-OMqNYA.js",
+    "replacements": [
+      {
+        "find": "throw new Error(\"文件不是有效的 GIF 动画。\")",
+        "replace": "throw new Error(\"Файл не является корректной GIF-анимацией.\")"
+      },
+      {
+        "find": "throw new Error(\"GIF 没有可用的动画帧。\")",
+        "replace": "throw new Error(\"В GIF нет подходящих кадров анимации.\")"
+      },
+      {
+        "find": "throw new Error(\"GIF 分辨率过大，请缩小后导入。\")",
+        "replace": "throw new Error(\"Слишком высокое разрешение GIF — уменьшите файл.\")"
+      },
+      {
+        "find": "throw new Error(\"GIF 动画帧尺寸无效。\")",
+        "replace": "throw new Error(\"Недопустимый размер кадра GIF.\")"
+      },
+      {
+        "find": "throw new Error(\"GIF 动画过于复杂，请缩小尺寸或减少帧数后导入。\")",
+        "replace": "throw new Error(\"GIF слишком тяжёлый — уменьшите размер или число кадров.\")"
+      },
+      {
+        "find": "throw new Error(\"GIF 画布初始化失败。\")",
+        "replace": "throw new Error(\"Не удалось инициализировать холст GIF.\")"
+      },
+      {
+        "find": "||\"导入 GIF\"",
+        "replace": "||\"Импорт GIF\""
+      },
+      {
+        "find": "throw new Error(\"GIF 动画解析失败，文件可能已损坏。\")",
+        "replace": "throw new Error(\"Не удалось прочитать GIF — возможно, файл повреждён.\")"
+      }
+    ]
+  },
+  {
+    "file": "static/image-to-frame-BkbHUXVG.js",
+    "replacements": [
+      {
+        "find": "throw new Error(\"作品格式无效，请导入点阵工作室导出的作品文件。\")",
+        "replace": "throw new Error(\"Неверный формат файла — импортируйте проект из Пиксель-студии.\")"
+      },
+      {
+        "find": "throw new Error(\"作品需要包含 1–20 帧。\")",
+        "replace": "throw new Error(\"Проект должен содержать 1–20 кадров.\")"
+      },
+      {
+        "find": "throw new Error(\"画面必须为 6 × 6 像素。\")",
+        "replace": "throw new Error(\"Размер кадра должен быть 6 × 6 пикселей.\")"
+      },
+      {
+        "find": "throw new Error(\"每个像素必须包含 0–255 的 RGB 整数。\")",
+        "replace": "throw new Error(\"Каждый пиксель должен содержать RGB-значения 0–255.\")"
+      },
+      {
+        "find": "throw new Error(\"帧率应在 1–6 FPS 之间。\")",
+        "replace": "throw new Error(\"Частота кадров должна быть от 1 до 6 FPS.\")"
+      },
+      {
+        "find": "throw new Error(\"无法读取图片像素。\")",
+        "replace": "throw new Error(\"Не удалось прочитать пиксели изображения.\")"
+      }
+    ]
+  },
+  {
+    "file": "static/base-hid-device-CX2GtNyE.js",
+    "replacements": [
+      {
+        "find": "throw new Error(\"设备正在等待重连\")",
+        "replace": "throw new Error(\"Устройство ожидает переподключения\")"
+      },
+      {
+        "find": "new Error(\"设备重连超时，请重新连接设备\")",
+        "replace": "new Error(\"Тайм-аут переподключения — подключите устройство заново\")"
+      }
+    ]
+  },
+  {
+    "file": "static/auth-session-Cel0vkGr.js",
+    "replacements": [
+      {
+        "find": "constructor(e=\"请先登录\")",
+        "replace": "constructor(e=\"Сначала выполните вход\")"
+      },
+      {
+        "find": "new y(\"登录超时，请重试\")",
+        "replace": "new y(\"Время входа истекло — повторите попытку\")"
+      }
+    ]
+  },
+  {
+    "file": "static/index-4K1MOpoR.js",
+    "replacements": [
+      {
+        "find": "t.textContent=\"应用启动失败，请重新加载后重试。\"",
+        "replace": "t.textContent=\"Ошибка запуска приложения — перезагрузите страницу.\""
+      }
+    ]
+  },
+  {
+    "file": "static/filter-CgcTL5ku.js",
+    "replacements": [
+      {
+        "find": "throw new Error(\"转身参数超出有效范围\")",
+        "replace": "throw new Error(\"Параметр разворота вне допустимого диапазона\")"
+      },
+      {
+        "find": "throw new Error(\"设备返回的转身参数无效\")",
+        "replace": "throw new Error(\"Устройство вернуло неверный параметр разворота\")"
+      },
+      {
+        "find": "s.isError?\"设备拒绝了型号修正指令\":\"success\"",
+        "replace": "s.isError?\"Устройство отклонило команду коррекции модели\":\"success\""
+      },
+      {
+        "find": "this.result(!1,r,\"设备未响应，请唤醒鼠标后重试\")",
+        "replace": "this.result(!1,r,\"Устройство не отвечает — разбудите мышь и повторите попытку\")"
+      }
+    ]
+  },
+  {
+    "file": "static/SvgIcon-Ufpq_ZkG.js",
+    "replacements": [
+      {
+        "find": "Fl(Zt.apiBadRequest,\"请求参数有误，请检查后重试\")",
+        "replace": "Fl(Zt.apiBadRequest,\"Неверные параметры запроса\")"
+      },
+      {
+        "find": "Fl(Zt.apiUnauthorized,\"登录已过期，请重新登录\")",
+        "replace": "Fl(Zt.apiUnauthorized,\"Сессия истекла — войдите снова\")"
+      },
+      {
+        "find": "Fl(Zt.apiForbidden,\"没有权限执行此操作\")",
+        "replace": "Fl(Zt.apiForbidden,\"Недостаточно прав для выполнения действия\")"
+      },
+      {
+        "find": "Fl(Zt.apiNotFound,\"请求的内容不存在\")",
+        "replace": "Fl(Zt.apiNotFound,\"Запрошенные данные не найдены\")"
+      },
+      {
+        "find": "Fl(Zt.apiTimeout,\"请求超时，请稍后重试\")",
+        "replace": "Fl(Zt.apiTimeout,\"Превышено время ожидания\")"
+      },
+      {
+        "find": "Fl(Zt.apiTooManyRequests,\"操作过于频繁，请稍后再试\")",
+        "replace": "Fl(Zt.apiTooManyRequests,\"Слишком много запросов — повторите позже\")"
+      },
+      {
+        "find": "Fl(Zt.apiServerError,\"服务器繁忙，请稍后重试\")",
+        "replace": "Fl(Zt.apiServerError,\"Сервер перегружен — повторите позже\")"
+      },
+      {
+        "find": "Fl(Zt.apiRequestFailed,\"请求失败，请稍后重试\")",
+        "replace": "Fl(Zt.apiRequestFailed,\"Ошибка запроса — повторите позже\")"
+      },
+      {
+        "find": "Fl(Zt.apiNetworkError,\"网络连接失败，请检查网络后重试\")",
+        "replace": "Fl(Zt.apiNetworkError,\"Ошибка сети — проверьте подключение\")"
+      },
+      {
+        "find": "throw new Error(\"缺少刷新凭证，请重新登录\")",
+        "replace": "throw new Error(\"Нет токена обновления — войдите снова\")"
+      },
+      {
+        "find": "throw new Error(\"刷新登录状态失败，请重新登录\")",
+        "replace": "throw new Error(\"Не удалось обновить сессию — войдите снова\")"
+      },
+      {
+        "find": "throw new Error(\"登录状态已变更，请重试\")",
+        "replace": "throw new Error(\"Состояние входа изменилось — повторите попытку\")"
+      },
+      {
+        "find": "e.message:\"刷新登录状态失败，请重新登录\"",
+        "replace": "e.message:\"Не удалось обновить сессию — войдите снова\""
+      },
+      {
+        "find": "Vw=[{title:\"首页卡片\"",
+        "replace": "Vw=[{title:\"Карточки на главной\""
+      },
+      {
+        "find": "{title:\"设备侧边栏\"",
+        "replace": "{title:\"Боковая панель устройства\""
+      },
+      {
+        "find": "{title:\"顶部导航栏\"",
+        "replace": "{title:\"Верхняя панель навигации\""
+      },
+      {
+        "find": "{title:\"补充导航槽位\"",
+        "replace": "{title:\"Дополнительные разделы\""
+      }
+    ]
   }
 ]

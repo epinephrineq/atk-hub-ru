@@ -2,7 +2,7 @@
 
 Исправленный и вычитанный русский перевод для настольного клиента **ATK HUB** (Windows), включая интерфейс, настройки мыши/сенсора/макросов, подсказку в системном трее, виджет батареи на панели задач и запасные уведомления.
 
-> **Текущая поддерживаемая версия:** `ASAR v88 / App v33` (`CUR_ASAR_VERSION: 88`, `APP_VERSION: 33`), релиз полировки `v88-app33.1`.
+> **Текущая поддерживаемая версия:** `ASAR v88 / App v33` (`CUR_ASAR_VERSION: 88`, `APP_VERSION: 33`), релиз `v88-app33.2`.
 
 ## Возможности
 
@@ -11,13 +11,16 @@
   - `static/RU-D8PRuv0w.js` (`763` строки) — синхронизированы `685` ключей, убраны китайские вкрапления, сохранены правильные плейсхолдеры `{0}`, выровнены «ё», `…`, `2.4 ГГц`.
   - `static/RU-BZm_xdGx.js` (`226` строк) — системные макросы Lua.
 - **Перевод захардкоженных UI-строк вне словарей (`locales/main_patches.json`)**:
-  - `9` файлов в `resources\main\app.asar` (`152` замены): подсказки кнопок шапки, окно перезагрузки после обновления драйвера, уведомления о смене DPI (`bootstrap`), игры и ошибки калибровки (`CalibrationDialog`), 10 встроенных пресетов подсветки (`useCustomLightPresets`), `AtkColorPicker`, описания/уведомления магазина плагинов (`plugin-market`), ошибка загрузки системных макросов, а также весь интерфейс плавающей панели и оверлея перевода выделения (`FloatingToolbar*`, `FloatingSelectionOverlayPage`).
+  - `22` файла в `resources\main\app.asar` (`825` замен):
+    - **«Тест клавиш»** (`KeyboardTest`: клавиатура, мышь, HID-устройства — **0** оставшихся иероглифов);
+    - **Компоненты `useDevice-CBIM0Bf7.js`**: `MyDeviceV3`, `OnboardingGuide`, `EffectAdvancedParams`, `VelotaCustomLightPresetPanel`, `ScreenImageUpload`, `PixelGrid`, `InternetCafeModeDialog`, `ScoreComposer`, `DemoKeymapEditor`, `MacroDetailDialog`, `TGLChangeKey`, `DesktopOnlyGuide`, предпросмотр профилей, фолбэк-названия подсветок и маршруты;
+    - **Плавающая панель / общие модули**: `FloatingToolbar*`, `FloatingSelectionOverlayPage`, `bootstrap`, `CalibrationDialog`, `useCustomLightPresets`, `AtkColorPicker`, `plugin-market`, `load-pc-script-page`, `bykb-keyboard-controller`, `keyboard-info.util`, `via`, `keyboard.code-map`, `profile-utils`, `gif-import`, `image-to-frame`, `base-hid-device`, `auth-session`, `index-4K1MOpoR`, `filter-CgcTL5ku`, `SvgIcon` (API-ошибки).
 - **Перевод трея, панели задач, диалогов и уведомлений (`resources\app.asar`)**:
   - Точечные замены через `locales/shell_patches.json` (`63` замены в `dist-electron/main/index.js`, `dist/notification/assets/Home-Cw9oKySU.js` и `dist/notification/assets/index-DmUEvfDV.js`):
     - Трей и виджет батареи на панели задач: *«Спящий режим»*, *«В сети»*, *«Зарядка»*, *«Сон»*.
     - Запасные уведомления о батарее и системе.
     - Windows-диалоги выбора/сохранения файлов, системные предупреждения (`Обновление`, `Сбой службы`, `Ошибка проверки лицензии`, перезагрузка), статусы служб `bykb-*`, автономное плавающее окно выделения, запасной трей и состояния питомца.
-- **Компактный WinForms-установщик (`ATK_HUB_RU_Installer.exe`, ~158 КБ)**:
+- **Компактный WinForms-установщик (`ATK_HUB_RU_Installer.exe`, ~196 КБ)**:
   - Не содержит проприетарных бинарников ATK HUB — вшивает только сжатые модули локализации и правила патча.
   - Автоматически запрашивает права администратора (`requireAdministrator`).
   - Сам ищет папку установки ATK HUB (есть кнопка «Обзор...»).
